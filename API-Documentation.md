@@ -873,12 +873,9 @@ Creates a new team.
 
   ```json
   {
+    "id": 3,
     "name": "New Team",
-    "description": "Description of the New Task",
-    "assigned_to": 3,
-    "due_date": "2023-05-25",
-    "completed": false,
-    "project_id": 1
+
   }
   ```
 
