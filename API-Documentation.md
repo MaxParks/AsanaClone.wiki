@@ -1,8 +1,5 @@
 # Asana Clone
 
-## Database Schema Design
-![Screenshot 2023-05-18 at 5 16 05 PM](https://github.com/MaxParks/AsanaClone/assets/107880032/680a49c3-a58e-42a3-9a23-0076bcbd8033)
-
 
 # API Documentation
 
