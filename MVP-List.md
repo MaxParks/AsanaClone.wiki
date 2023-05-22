@@ -1,27 +1,27 @@
 * What features are needed to make this an application that people would use?
 
 Project Management:
-* 		Users can create a project 
-* 		Users can view existing projects
-* 		Users can update existing projects 
-* 		Users can delete projects
+		Users can create a project 
+ 		Users can view existing projects
+ 		Users can update existing projects 
+ 		Users can delete projects
 
 Task Management:
-* 		Users can create a task 
-* 		Users can view existing tasks
-* 		Users can update existing tasks 
-* 		Users can delete tasks
+		Users can create a task 
+ 		Users can view existing tasks
+ 		Users can update existing tasks 
+ 		Users can delete tasks
 
 Team Collaboration:
-* 		Users can create a new team 
-* 		Users can view teams
-* 		Users can add new members to teams
-* 		Users can delete teams
+  		Users can create a new team 
+ 		Users can view teams
+ 		Users can add new members to teams
+ 		Users can delete teams
 
 Task Comments:
-* 		Users can leave comments on tasks 
-* 		Users can view the comments on tasks
-* 		Users can delete tasks
+ 		Users can leave comments on tasks 
+ 		Users can view the comments on tasks
+ 		Users can delete tasks
 
 * What features would be nice to have if the minimum viable product gets finished?
      Direct Messaging:
