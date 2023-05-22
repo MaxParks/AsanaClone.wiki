@@ -119,6 +119,7 @@ Creates a new user, logs them in as the current user, and returns the current us
 Authenticate and log in a user.
 
 * Require Authentication: No
+* Require Authorization: No
 
 * Request
 
@@ -186,6 +187,7 @@ Authenticate and log in a user.
 Retrieve the user's profile information.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -208,25 +210,12 @@ Retrieve the user's profile information.
 }
 ```
 
-* Error Response: Unauthorized
-
-  * Status Code: 401
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-```json
-{
-  "message": "Unauthorized",
-  "statusCode": 401
-}
-```
-
 ## Retrieve User Projects
 
 Retrieve the projects associated with the user.
 
 * Require Authentication: Yes
-* Require proper authorization: Projects must belong to the current user
+* Require Authorization: Yes 
 
 * Request
 
@@ -262,24 +251,11 @@ Retrieve the projects associated with the user.
 ]
 ```
 
-* Error Response: Unauthorized
-
-  * Status Code: 401
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-```json
-{
-  "message": "Unauthorized",
-  "statusCode": 401
-}
-```
-
-
 # Project Endpoints
 ## Retrieve All Projects
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -322,6 +298,7 @@ Retrieve the projects associated with the user.
 Retrieve a specific project by its ID.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -364,6 +341,7 @@ Retrieve a specific project by its ID.
 Create a new project.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
