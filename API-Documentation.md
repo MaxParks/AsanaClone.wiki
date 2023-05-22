@@ -873,7 +873,7 @@ Creates a new team.
 
   ```json
   {
-    "name": "New Task",
+    "name": "New Team",
     "description": "Description of the New Task",
     "assigned_to": 3,
     "due_date": "2023-05-25",
@@ -916,20 +916,19 @@ Creates a new team.
 
 ## Update a specific team by ID
 
-Updates a specific team by its ID.
+Adds a new member to a team 
 
 * Require Authentication: Yes
 
 * Request
 
   * Method: PUT
-  * URL: /api/teams/:id
+  * URL: /api/teams/:teamId/members
   * Body:
 
   ```json
     {
-    "name": "Updated Team",
-    "description": "Updated team description"
+    "user_id": 1
   }
   ```
 
@@ -941,10 +940,7 @@ Updates a specific team by its ID.
   * Response Body:
   ```json
   {
-    "id": 1,
-    "name": "Updated Team",
-    "description": "Updated team description",
-    "created_at": "2023-05-17T12:00:00Z"
+    "message": "Team member successfully added!"
   }
   ```
 
