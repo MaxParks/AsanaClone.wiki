@@ -211,50 +211,6 @@ Retrieve the user's profile information.
 }
 ```
 
-## Retrieve Projects owned by the Current User 
-
-Retrieve projects owned by the current User.
-
-* Require Authentication: Yes
-* Require Authorization: Yes
-
-* Request
-
-  * Method: GET
-  * URL: /api/projects/:ownerId
-
-* Successful Response:
-
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-}
-```
-* Error Response: Project not found
-
-  * Status Code: 404
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-```json
-{
-  "message": "Project not found",
-  "statusCode": 404
-}
-```
-
-
 # Project Endpoints
 ## Retrieve All Projects
 
@@ -295,6 +251,37 @@ Retrieve projects owned by the current User.
     "created_at": "2023-05-18T10:30:00Z"
   }
 ]
+```
+
+## Retrieve Projects owned by the Current User 
+
+Retrieve projects owned by the current User.
+
+* Require Authentication: Yes
+* Require Authorization: Yes
+
+* Request
+
+  * Method: GET
+  * URL: /api/projects/current
+
+* Successful Response:
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "id": 1,
+  "owner_id": 1,
+  "team_id": 1,
+  "name": "Project A",
+  "description": "a cool project",
+  "due_date": "07/01/2023",
+  "created_at": "2023-05-17T12:00:00Z"
+}
 ```
 
 ## Retrieve Project by ID
@@ -400,14 +387,13 @@ Create a new project.
 Update a specific project by its ID.
 
 * Require Authentication: Yes
-* Require proper authorization: Project must belong to the current user
+* Require Authorization: Yes
 
 * Request
 
   * Method: PUT
   * URL: /api/projects/:id
   * Headers:
-      * Authorization: Bearer {access_token}
       * Content-Type: application/json
   * Body:
 
@@ -450,25 +436,12 @@ Update a specific project by its ID.
 }
 ```
 
-* Error Response: Require proper authorization
-
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-    * Response Body:
-```json
-{
-  "message": "Forbidden",
-  "statusCode": 403
-}
-```
-
 ## Delete Project
 
 Delete a specific project by its ID.
 
 * Require Authentication: Yes
-* Require proper authorization: Project must belong to the current user
+* Require Authorization: Yes
 
 * Request
 
@@ -479,8 +452,12 @@ Delete a specific project by its ID.
 
   * Status Code: 204
   * Headers:
-    * Authorization: Bearer {access_token}
-  * No response body is returned.
+    * Content-Type: application/json
+  * Response Body:
+```json
+{
+  "message": "Successfully Deleted." 
+```
 
 * Error Response: Project not found
 
@@ -495,26 +472,13 @@ Delete a specific project by its ID.
 }
 ```
 
-* Error Response: Require proper authorization
-
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-```json
-{
-  "message": "Forbidden",
-  "statusCode": 403
-}
-```
-
-
 # Task Endpoints
 ## Retrieve all tasks
 
 Retrieves all tasks.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -557,6 +521,7 @@ Retrieves all tasks.
 Retrieves a specific task by its ID.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -597,6 +562,37 @@ Retrieves a specific task by its ID.
 }
 ```
 
+## Retrieve Tasks owned by the Current User 
+
+Retrieve tasks owned by the current User.
+
+* Require Authentication: Yes
+* Require Authorization: Yes
+
+* Request
+
+  * Method: GET
+  * URL: /api/tasks/current
+
+* Successful Response:
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+    "id": 1,
+    "name": "Task 1",
+    "description": "Description of Task 1",
+    "assigned_to": 2,
+    "due_date": "2023-05-20",
+    "completed": false,
+    "project_id": 1,
+    "created_at": "2023-05-18T10:30:00Z"
+}
+```
 
 ## Create a new task
 
@@ -659,6 +655,7 @@ Creates a new task.
 Updates a specific task by its ID.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -709,27 +706,12 @@ Updates a specific task by its ID.
 }
 ```
 
-* Error Response: Require proper authorization
-
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-
-```json
-{
-  "message": "Forbidden",
-  "statusCode": 403
-}
-```
-
-
 ## Delete Task
 
 Delete a specific task by its ID.
 
 * Require Authentication: Yes
-* Require proper authorization: Task must belong to the current user
+* Require Authorization: Yes
 
 * Request
 
@@ -763,6 +745,7 @@ Delete a specific task by its ID.
 Retrieves all teams.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -798,6 +781,7 @@ Retrieves all teams.
 Retrieves a specific team by it's ID.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -840,6 +824,7 @@ Retrieves a specific team by it's ID.
 Creates a new team.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -881,24 +866,12 @@ Creates a new team.
 }
 ```
 
-* Error Response: Require proper authorization
-
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-```json
-{
-  "message": "Forbidden",
-  "statusCode": 403
-}
-```
-
 ## Update a specific team by ID
 
 Adds a new member to a team 
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -936,26 +909,12 @@ Adds a new member to a team
   "statusCode": 404
 }
 ```
-
-* Error Response: Require proper authorization
-
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-```json
-{
-  "message": "Forbidden",
-  "statusCode": 403
-}
-```
-
 ## Delete Team
 
 Delete a specific team by its ID.
 
 * Require Authentication: Yes
-* Require proper authorization: Team must belong to the current user
+* Require Authorization: Yes
 
 * Request
 
