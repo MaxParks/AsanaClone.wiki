@@ -899,6 +899,18 @@ Creates a new team.
 }
 ```
 
+* Error Response: Require proper authorization
+
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+```json
+{
+  "message": "Forbidden",
+  "statusCode": 403
+}
+```
 
 ## Update a specific team by ID
 
