@@ -49,6 +49,7 @@ All endpoints that require authentication and the current user does not have the
 Creates a new user, logs them in as the current user, and returns the current user's information.
 
 * Require Authentication: No
+* Require Authorization: No
 
 * Request
 
@@ -210,46 +211,49 @@ Retrieve the user's profile information.
 }
 ```
 
-## Retrieve User Projects
+## Retrieve Projects owned by the Current User 
 
-Retrieve the projects associated with the user.
+Retrieve projects owned by the current User.
 
 * Require Authentication: Yes
-* Require Authorization: Yes 
+* Require Authorization: Yes
 
 * Request
 
   * Method: GET
-  * URL: /api/user/projects
+  * URL: /api/projects/:ownerId
 
-* Successful Response
+* Successful Response:
 
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
   * Response Body:
+
 ```json
-[
-  {
-    "id": 1,
-    "owner_id": 1,
-    "team_id": 1,
-    "name": "Project A",
-    "description": "a cool project",
-    "due_date": "07/01/2023",
-    "created_at": "2023-05-17T12:00:00Z"
-  },
-  {
-    "id": 2,
-    "owner_id": 2,
-    "team_id": 1,
-    "name": "Project B",
-    "description": "a bad project",
-    "due_date": "08/22/2023",
-    "created_at": "2023-05-18T10:30:00Z"
-  }
-]
+{
+  "id": 1,
+  "owner_id": 1,
+  "team_id": 1,
+  "name": "Project A",
+  "description": "a cool project",
+  "due_date": "07/01/2023",
+  "created_at": "2023-05-17T12:00:00Z"
+}
 ```
+* Error Response: Project not found
+
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+```json
+{
+  "message": "Project not found",
+  "statusCode": 404
+}
+```
+
 
 # Project Endpoints
 ## Retrieve All Projects
