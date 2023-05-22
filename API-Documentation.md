@@ -863,40 +863,28 @@ Creates a new team.
 
   * Method: POST
   * URL: /api/teams
+  * Body:
+  ```json
+  {
+    "name": "New Team"
+  }
+  ```
 
 * Successful Response:
 
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
-  * Body:
+  * Response Body:
 
   ```json
   {
     "id": 3,
     "name": "New Team",
-
+    "created_at": "2023-05-18T14:15:00Z",
+    "updated_at": "2023-05-18T14:15:00Z"
   }
   ```
-
-  * Successful Response:
-
-    * Status Code: 200
-    * Headers:
-      * Content-Type: application/json
-    * Response Body:
-    ```json
-    {
-    "id": 3,
-    "name": "New Task",
-    "description": "Description of the New Task",
-    "assigned_to": 3,
-    "due_date": "2023-05-25",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T14:15:00Z"
-    }
-    ```
 
 * Error Response: Invalid request body
 
@@ -910,6 +898,7 @@ Creates a new team.
   "statusCode": 400
 }
 ```
+
 
 ## Update a specific team by ID
 
