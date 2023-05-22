@@ -1,10 +1,10 @@
 * What features are needed to make this an application that people would use?
 
-Project Management:
-		* Users can create a project 
- 		* Users can view existing projects
- 		* Users can update existing projects 
- 		* Users can delete projects
+## Project Management:
+* Users can create a project 
+* Users can view existing projects
+* Users can update existing projects 
+* Users can delete projects
 
 Task Management:
 		Users can create a task 
