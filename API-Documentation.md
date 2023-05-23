@@ -539,8 +539,7 @@ Retrieves a specific task by its ID.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-
-  ```json
+```json
  [
   {
     "id": 1,
