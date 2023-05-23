@@ -738,6 +738,49 @@ Delete a specific task by its ID.
 }
 ```
 
+## Retrieve all comments for a specific task 
+
+Retrieves all of the comments left on a specific task.
+
+* Require Authentication: Yes
+* Require Authorization: Yes
+
+* Request
+
+  * Method: GET
+  * URL: /api/tasks/:taskId
+
+* Successful Response:
+
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+```json
+[
+  {
+    "id": 1,
+    "name": "Task 1",
+    "description": "Description of Task 1",
+    "assigned_to": 2,
+    "due_date": "2023-05-20",
+    "completed": false,
+    "project_id": 1,
+    "created_at": "2023-05-18T10:30:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Task 2",
+    "description": "Description of Task 2",
+    "assigned_to": 3,
+    "due_date": "2023-05-22",
+    "completed": false,
+    "project_id": 1,
+    "created_at": "2023-05-18T11:45:00Z"
+  }
+]
+```
+
 # Team Endpoints
 
 ## Retrieve all teams
