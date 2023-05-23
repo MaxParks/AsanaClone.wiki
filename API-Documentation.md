@@ -651,10 +651,9 @@ Creates a new task.
     "completed": false,
     "project_id": 1
   }
-
   ```
 
-  * Successful Response:
+ * Successful Response:
 
     * Status Code: 201
     * Headers:
@@ -672,7 +671,7 @@ Creates a new task.
     "created_at": "2023-05-18T14:15:00Z"
     "updated_at": "2023-05-18T10:30:00Z"
   }
-    ```
+  ```
 
   * Error Response: Invalid request body
 
