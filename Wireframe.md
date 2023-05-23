@@ -21,11 +21,28 @@
 ![Screenshot 2023-05-22 at 5 23 37 PM](https://github.com/MaxParks/AsanaClone/assets/103895652/ea20d727-8448-4c3f-8251-f36c59ff34ea)
 
 ### Read
-<img width="855" alt="Screenshot 2023-05-22 at 5 52 43 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/2c770b43-7216-405e-8ee0-eccf5859808c">
-<img width="858" alt="Screenshot 2023-05-22 at 5 54 45 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/f4599492-e9d2-4ce9-8df1-65af46a8ddce">
+<img width="960" alt="Screenshot 2023-05-22 at 6 07 02 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/6bae6b2c-4778-441e-8ce1-091349fbc829">
+<img width="960" alt="Screenshot 2023-05-22 at 6 07 13 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/48d8cd74-ac91-4dae-a0e4-cafc6cfee7c3">
 
 ### Update
-<img width="855" alt="Screenshot 2023-05-22 at 5 55 22 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/325ab695-7334-416b-8ede-e6a603e48ee2">
+<img width="958" alt="Screenshot 2023-05-22 at 6 07 31 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/6a2d44be-3b3c-47c8-84ba-28da0f4234d7">
+
 
 ### Delete
-<img width="854" alt="Screenshot 2023-05-22 at 5 55 45 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/4f647a74-ce0d-4ff7-b474-e21fed57c147">
+<img width="961" alt="Screenshot 2023-05-22 at 6 07 40 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/d019b94e-2a16-46fc-9fc9-47b9cf28a134">
+
+
+## Tasks
+### Create
+<img width="715" alt="Screenshot 2023-05-22 at 5 59 24 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/75cd741f-8a4a-4fcf-8879-b5510734de34">
+
+### Read
+<img width="931" alt="Screenshot 2023-05-22 at 6 08 05 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/72a53d7e-3d85-4c8e-bffa-3097c714f326">
+
+
+### Update
+<img width="932" alt="Screenshot 2023-05-22 at 6 08 55 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/445ccb76-d33d-4bc5-a007-1f6aeed0a86c">
+
+
+### Delete
+<img width="931" alt="Screenshot 2023-05-22 at 6 09 12 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/08f48677-a054-46a3-b32f-0dfd8477e23d">
