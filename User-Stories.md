@@ -6,7 +6,7 @@
 
 Acceptance Criteria:
 I should be able to provide my desired email, and password to create a new account.
-Upon successful sign-up, I should receive a confirmation message.
+Upon successful sign-up, I should be redirected to the dashboard or home page.
 
 ## LOGIN:
 As a registered user, I want to be able to log in to my account securely to access my projects and tasks.
