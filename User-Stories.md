@@ -25,7 +25,6 @@ After logging out, I should be redirected to the login page or a logged-out stat
 # Project Management:
 
 ## CREATE PROJECT:
-There should be a 
 As a user, I want to create a new project so that I can organize my tasks and collaborate with team members.
 
 Acceptance Criteria: 
@@ -54,7 +53,7 @@ Acceptance Criteria:
 * The tasks list component should be rendered below this with the relevant project’s tasks
 
 ## UPDATE PROJECT:
-As a user, I want the ability to update project details, such as the project name, description, and due date.
+As the owner of a project, I want the ability to update project details, such as the project name, description, and due date.
 
 Acceptance Criteria: 
 * I should be able to click the ‘Edit project details’ button from the dropdown
@@ -65,7 +64,7 @@ Acceptance Criteria:
 * When changes are saved, the updated details should be reflected in the project overview
 
 ## DELETE PROJECT:
-As a user, I want to be able to delete a project that is no longer needed.
+As the owner of a project, I want to be able to delete a project that is no longer needed.
 
 Acceptance Criteria:
 * I should be able to click the ‘Delete project’ button from the dropdown
