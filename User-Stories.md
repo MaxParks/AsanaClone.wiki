@@ -29,8 +29,20 @@ There should be a
 As a user, I want to create a new project so that I can organize my tasks and collaborate with team members.
 
 Acceptance Criteria:
-I should be able to provide a project name, description, and set a due date.
-After creation, the project should be visible in the project list.
+Acceptance Criteria: 
+* There should be ‘Create Project’ buttons in the current user’s home page and the team overview
+* Upon clicking the ‘Create Project’ button, the user should be navigated to the first half of a form
+* The first part of the form should have a title ‘Create a new project’ and two inputs: ‘Project Name’ and ‘Select a Team’
+* Project name has validation: ‘Project name is required’
+* There should be a button ‘Continue’ that is disabled if validations are not met
+* This button should take you to another window that is the second part of the form
+* The second part of the form should have a title ‘Add the details’, a text area input ‘Project Description’, and a date input ‘Due Date’
+* The Project Description and Due Date inputs are not required
+* The due date input should have validations: ‘Must be in MM/DD/YYYY format’ and ‘Date cannot be in the past’
+* There should be a button at the bottom of the form that says ‘Go to project’
+* All validation messages should show under each field in red text
+* After creation, should redirect to the project overview 
+* The project should now be visible in the project list
 
 ## READ PROJECT:
 As a user, I want to be able to view all my projects and their associated tasks.
