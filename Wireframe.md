@@ -17,5 +17,6 @@
 
 ## Project
 ### Create
-<img width="1221" alt="Screenshot 2023-05-22 at 5 23 27 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/9ae8ebc5-789d-416f-8901-6c2a46c3b8f7">
-<img width="1220" alt="Screenshot 2023-05-22 at 5 23 37 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/083bdc88-8ae8-49a0-a968-ebd466ea5436">
+![Screenshot 2023-05-22 at 5 23 27 PM](https://github.com/MaxParks/AsanaClone/assets/103895652/a4163583-9ed1-4329-a5bf-0cfe461b7d38)
+![Screenshot 2023-05-22 at 5 23 37 PM](https://github.com/MaxParks/AsanaClone/assets/103895652/ea20d727-8448-4c3f-8251-f36c59ff34ea)
+
