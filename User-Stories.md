@@ -28,7 +28,6 @@ After logging out, I should be redirected to the login page or a logged-out stat
 There should be a 
 As a user, I want to create a new project so that I can organize my tasks and collaborate with team members.
 
-Acceptance Criteria:
 Acceptance Criteria: 
 * There should be ‘Create Project’ buttons in the current user’s home page and the team overview
 * Upon clicking the ‘Create Project’ button, the user should be navigated to the first half of a form
@@ -48,8 +47,9 @@ Acceptance Criteria:
 As a user, I want to be able to view all my projects and their associated tasks.
 
 Acceptance Criteria: 
-* On the project overview, there should be a header with the project icon, project name, and a dropdown icon
-* The dropdown icon should list ‘Edit project details’ and ‘Delete project’
+* On the project overview, there should be a header with the project icon and project name
+* If I am the owner of the project, I should see a dropdown icon
+    * The dropdown icon should list ‘Edit project details’ and ‘Delete project’
 * The main content section should have a div at the top with the project description on the left and the due date on the right
 * The tasks list component should be rendered below this with the relevant project’s tasks
 
@@ -68,8 +68,13 @@ Acceptance Criteria:
 As a user, I want to be able to delete a project that is no longer needed.
 
 Acceptance Criteria:
-I should be able to access the project settings or delete mode.
-Confirming the deletion should permanently remove the project and its associated tasks.
+* I should be able to click the ‘Delete project’ button from the dropdown
+* A modal should pop up with the title ‘Delete the “project name” project?’
+*  There should be a message warning that all associated tasks will be deleted
+* There should be cancel and delete buttons
+* Confirming the deletion should permanently remove the project and its associated tasks
+* Deleting should redirect to the current user’s home page
+
 
 # Task Management:
 
