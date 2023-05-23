@@ -254,6 +254,7 @@ Retrieve the user's profile information.
     "description": "a bad project",
     "due_date": "08/22/2023",
     "created_at": "2023-05-18T10:30:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
   }
 ]
 ```
@@ -286,6 +287,8 @@ Retrieve projects owned by the current User.
   "description": "a cool project",
   "due_date": "07/01/2023",
   "created_at": "2023-05-17T12:00:00Z"
+  "updated_at": "2023-05-18T10:30:00Z"
+
 }
 ```
 
@@ -317,6 +320,7 @@ Retrieve a specific project by its ID.
   "description": "a cool project",
   "due_date": "07/01/2023",
   "created_at": "2023-05-17T12:00:00Z"
+  "updated_at": "2023-05-18T10:30:00Z"
 }
 ```
 * Error Response: Project not found
@@ -372,6 +376,8 @@ Create a new project.
   "description": "a cool project",
   "due_date": "07/01/2023",
   "created_at": "2023-05-17T12:00:00Z"
+  "updated_at": "2023-05-18T10:30:00Z"
+
 }
 ```
 * Error Response: Invalid request body
@@ -425,6 +431,8 @@ Update a specific project by its ID.
   "description": "a cool project",
   "due_date": "07/01/2023",
   "created_at": "2023-05-17T12:00:00Z"
+  "updated_at": "2023-05-18T10:30:00Z"
+
 }
 ```
 * Error Response: Project not found
@@ -507,6 +515,8 @@ Retrieves all tasks.
     "completed": false,
     "project_id": 1,
     "created_at": "2023-05-18T10:30:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
+
   },
   {
     "id": 2,
@@ -517,6 +527,7 @@ Retrieves all tasks.
     "completed": false,
     "project_id": 1,
     "created_at": "2023-05-18T11:45:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
   }
 ]
 ```
@@ -613,6 +624,7 @@ Retrieve tasks owned by the current User.
     "completed": false,
     "project_id": 1,
     "created_at": "2023-05-18T10:30:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
 }
 ```
 
@@ -621,6 +633,7 @@ Retrieve tasks owned by the current User.
 Creates a new task.
 
 * Require Authentication: Yes
+* Require Authorization: Yes
 
 * Request
 
@@ -655,6 +668,7 @@ Creates a new task.
     "completed": false,
     "project_id": 1,
     "created_at": "2023-05-18T14:15:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
   }
     ```
 
@@ -711,6 +725,7 @@ Updates a specific task by its ID.
       "completed": true,
       "project_id": 1,
       "created_at": "2023-05-18T10:30:00Z"
+      "updated_at": "2023-05-18T10:30:00Z"
   }
     ```
 
@@ -759,6 +774,53 @@ Delete a specific task by its ID.
   "statusCode": 404
 }
 ```
+## Create a new comment on task
+
+Creates a new comment on a specific task.
+
+* Require Authentication: Yes
+* Require Authorization: Yes
+
+* Request
+
+  * Method: POST
+  * URL: /api/tasks/:id
+  * Body:
+  ```json
+  {
+    "comment": "This is a new comment"
+  }
+  ```
+
+  * Successful Response:
+
+    * Status Code: 201
+    * Headers:
+      * Content-Type: application/json
+    * Response Body:
+    ```json
+    {
+     "id": 1,
+     "user_id": 1, 
+     "task_id": 1,
+     "comment": "This is a new comment"
+     "created_at": "2023-05-18T10:30:00Z"
+     "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ```
+
+  * Error Response: Invalid request body
+
+    * Status Code: 400
+    * Headers:
+        * Content-Type: application/json
+    * Response Body:
+```json
+{
+  "message": "Invalid request body",
+  "statusCode": 400
+}
+```
 
 
 # Team Endpoints
@@ -789,12 +851,15 @@ Retrieves all teams.
       "name": "Team A",
       "description": "A cool team",
       "created_at": "2023-05-17T12:00:00Z"
+      "updated_at": "2023-05-18T10:30:00Z"
+
     },
     {
       "id": 2,
       "name": "Team B",
       "description": "Another cool team",
-      "created_at": "2023-05-18T10:30:00Z"
+      "created_at": "2023-05-18T10:30:00Z"\
+      "updated_at": "2023-05-18T10:30:00Z"
     }
   ]
 ```
