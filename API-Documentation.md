@@ -541,6 +541,7 @@ Retrieves a specific task by its ID.
   * Response Body:
 
   ```json
+ [
   {
     "id": 1,
     "name": "Task 1",
@@ -550,7 +551,24 @@ Retrieves a specific task by its ID.
     "completed": false,
     "project_id": 1,
     "created_at": "2023-05-18T10:30:00Z"
-    }
+    "updated_at": "2023-05-18T10:30:00Z",
+    "TaskComments": 
+         [ 
+        {
+           "id": 1,
+           "user_id": 1, 
+           "task_id": 1, 
+           "comment": "First comment :D"
+        },
+        {
+           "id": 2,
+           "user_id": 1, 
+           "task_id": 1, 
+           "comment": "Second comment :)))"
+         }
+     ]
+  }
+]
   ```
 
 * Error Response: Task not found
@@ -743,53 +761,6 @@ Delete a specific task by its ID.
 }
 ```
 
-## Retrieve all comments for a specific task 
-
-Retrieves all of the comments left on a specific task.
-
-* Require Authentication: Yes
-* Require Authorization: Yes
-
-* Request
-
-  * Method: GET
-  * URL: /api/tasks/:taskId
-
-* Successful Response:
-
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-```json
-[
-  {
-    "id": 1,
-    "name": "Task 1",
-    "description": "Description of Task 1",
-    "assigned_to": 2,
-    "due_date": "2023-05-20",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z",
-    "TaskComments": 
-         [ 
-        {
-           "id": 1,
-           "user_id": 1, 
-           "task_id": 1, 
-           "comment": "First comment :D"
-        },
-        {
-           "id": 2,
-           "user_id": 1, 
-           "task_id": 1, 
-           "comment": "Second comment :)))"
-         }
-  ]
-]
-```
 
 # Team Endpoints
 
