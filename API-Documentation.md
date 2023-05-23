@@ -3,7 +3,7 @@
 
 
 ##  USER AUTHENTICATION AND AUTHORIZATION
-## All endpoints that require authentication
+### All endpoints that require authentication
 
 All endpoints that require a current user to be logged in.
 
@@ -23,7 +23,7 @@ All endpoints that require a current user to be logged in.
 }
 ```
 
-## All endpoints that require proper authorization
+### All endpoints that require proper authorization
 
 All endpoints that require authentication and the current user does not have the correct role(s) or permission(s).
 
@@ -43,8 +43,8 @@ All endpoints that require authentication and the current user does not have the
 }
 ```
 
-#  User Endpoints
-##  Sign Up a User
+##  User Endpoints
+###  Sign Up a User
 
 Creates a new user, logs them in as the current user, and returns the current user's information.
 
@@ -119,7 +119,7 @@ Creates a new user, logs them in as the current user, and returns the current us
 }
 ```
 
-##  Log In a User
+###  Log In a User
 
 Authenticate and log in a user.
 
@@ -187,7 +187,7 @@ Authenticate and log in a user.
     }
     ```
 
-## Retrieve User Profile
+### Retrieve User Profile
 
 Retrieve the user's profile information.
 
@@ -216,8 +216,8 @@ Retrieve the user's profile information.
 }
 ```
 
-# Project Endpoints
-## Retrieve All Projects
+## Project Endpoints
+### Retrieve All Projects
 
 * Require Authentication: Yes
 * Require Authorization: Yes
@@ -261,7 +261,7 @@ Retrieve the user's profile information.
 ]
 ```
 
-## Retrieve Projects owned by the Current User 
+### Retrieve Projects owned by the Current User 
 
 Retrieve projects owned by the current User.
 
@@ -294,7 +294,7 @@ Retrieve projects owned by the current User.
 }
 ```
 
-## Retrieve Project by ID
+### Retrieve Project by ID
 
 Retrieve a specific project by its ID.
 
@@ -338,7 +338,7 @@ Retrieve a specific project by its ID.
 }
 ```
 
-## Create New Project
+### Create New Project
 
 Create a new project.
 
@@ -395,7 +395,7 @@ Create a new project.
   "statusCode": 400
 }
 ```
-## Update Project
+### Update Project
 
 Update a specific project by its ID.
 
@@ -451,7 +451,7 @@ Update a specific project by its ID.
 }
 ```
 
-## Delete Project
+### Delete Project
 
 Delete a specific project by its ID.
 
@@ -487,8 +487,8 @@ Delete a specific project by its ID.
 }
 ```
 
-# Task Endpoints
-## Retrieve all tasks
+## Task Endpoints
+### Retrieve all tasks
 
 Retrieves all tasks.
 
@@ -534,7 +534,7 @@ Retrieves all tasks.
 ]
 ```
 
-## Retrieve a specific task by ID
+### Retrieve a specific task by ID
 
 Retrieves a specific task by its ID.
 
@@ -597,7 +597,7 @@ Retrieves a specific task by its ID.
 }
 ```
 
-## Retrieve Tasks owned by the Current User 
+### Retrieve Tasks owned by the Current User 
 
 Retrieve tasks owned by the current User.
 
@@ -630,7 +630,7 @@ Retrieve tasks owned by the current User.
 }
 ```
 
-## Create a new task
+### Create a new task
 
 Creates a new task.
 
@@ -688,7 +688,7 @@ Creates a new task.
 ```
 
 
-## Update a specific task by ID
+### Update a specific task by ID
 
 Updates a specific task by its ID.
 
@@ -745,7 +745,7 @@ Updates a specific task by its ID.
 }
 ```
 
-## Delete Task
+### Delete Task
 
 Delete a specific task by its ID.
 
@@ -777,7 +777,7 @@ Delete a specific task by its ID.
 }
 ```
 
-## Create a new comment on task
+### Create a new comment on task
 
 Creates a new comment on a specific task.
 
@@ -825,7 +825,7 @@ Creates a new comment on a specific task.
 }
 ```
 
-## Delete a comment on a Task
+### Delete a comment on a Task
 
 Delete a comment from a specific task.
 
@@ -857,9 +857,9 @@ Delete a comment from a specific task.
 }
 ```
 
-# Team Endpoints
+## Team Endpoints
 
-## Retrieve all teams
+### Retrieve all teams
 
 Retrieves all teams.
 
@@ -898,7 +898,7 @@ Retrieves all teams.
   ]
 ```
 
-## Retrieve a specific team by ID
+### Retrieve a specific team by ID
 
 Retrieves a specific team by it's ID.
 
@@ -942,7 +942,7 @@ Retrieves a specific team by it's ID.
 ```
 
 
-## Create a Team
+### Create a Team
 
 Creates a new team.
 
@@ -989,7 +989,7 @@ Creates a new team.
 }
 ```
 
-## Update a specific team by ID
+### Update a specific team by ID
 
 Adds a new member to a team 
 
@@ -1032,7 +1032,7 @@ Adds a new member to a team
   "statusCode": 404
 }
 ```
-## Delete Team
+### Delete Team
 
 Delete a specific team by its ID.
 
