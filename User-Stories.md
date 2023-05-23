@@ -94,11 +94,10 @@ I should be able to provide a team name.
 After creation, the team should be visible in the team list.
 
 ## UPDATE TEAM:
-As a user, I want the ability to update team details, such as the team name.
+As a user, I want the ability to update the associated members of a team.
 
 Acceptance Criteria:
-I should be able to access the team settings or edit mode.
-I should be able to modify the team name.
+I should be able to modify the members of a team.
 Changes should be saved and reflected in the team details.
 
 ## DELETE TEAM:
@@ -106,14 +105,7 @@ As a user, I want to be able to delete a team that is no longer needed.
 
 Acceptance Criteria:
 I should be able to access the team settings or delete mode.
-Confirming the deletion should permanently remove the team and its associated members.
-
-## INVITE TEAM MEMBER:
-Once on a team, I want to invite new members to join my team.
-
-Acceptance Criteria:
-I should be able to send an invitation to a user by providing their email.
-The invited user should receive an invitation notification or email.
+Confirming the deletion should permanently remove the team and it's associated members.
 
 # Task Comments:
 
