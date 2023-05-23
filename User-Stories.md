@@ -56,10 +56,13 @@ Acceptance Criteria:
 ## UPDATE PROJECT:
 As a user, I want the ability to update project details, such as the project name, description, and due date.
 
-Acceptance Criteria:
-I should be able to access the project settings or edit mode.
-I should be able to modify the project name, description, and due date.
-Changes should be saved and reflected in the project details.
+Acceptance Criteria: 
+* I should be able to click the ‘Edit project details’ button from the dropdown
+* There should be a modal with a title of ‘Project Details’
+* There should be inputs ‘Name’,  ‘Due date’, and ‘Description’
+* The user should not be able to edit the team or owner
+* Name and description should be required
+* When changes are saved, the updated details should be reflected in the project overview
 
 ## DELETE PROJECT:
 As a user, I want to be able to delete a project that is no longer needed.
