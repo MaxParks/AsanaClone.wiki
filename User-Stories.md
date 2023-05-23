@@ -2,21 +2,21 @@
 
 # User Authentication:
 
-### SIGN UP:
+## SIGN UP:
  As a new user, I want to be able to sign up for an account so that I can access the project management features.
 
 Acceptance Criteria:
 I should be able to provide my desired email, and password to create a new account.
 Upon successful sign-up, I should receive a confirmation message.
 
-### LOGIN:
+## LOGIN:
 As a registered user, I want to be able to log in to my account securely to access my projects and tasks.
 
 Acceptance Criteria:
 I should be able to enter my email and password to log in.
 After successful login, I should be redirected to the dashboard or home page.
 
-### LOGOUT:
+## LOGOUT:
 As a logged-in user, I want the ability to log out of my account to ensure the security of my information.
 
 Acceptance Criteria:
