@@ -9,6 +9,6 @@
 <img width="926" alt="Screenshot 2023-05-22 at 5 08 25 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/077ab524-2cc0-4d7c-b2fc-15f39af63ef1">
 <img width="927" alt="Screenshot 2023-05-22 at 5 08 32 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/6c0576a9-b5d3-4f58-b28b-f47ca7208550">
 
-## Logged In User Home Page
+## Current User Home Page
 ![Image 5-22-23 at 5 13 PM](https://github.com/MaxParks/AsanaClone/assets/103895652/b4b20aa3-14b3-44bc-9582-74047a62ebd1)
 
