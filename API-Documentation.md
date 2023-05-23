@@ -58,6 +58,7 @@ Creates a new user, logs them in as the current user, and returns the current us
   * Headers:
      * Content-Type: application/json
   * Body:
+
 ```json
 {
   "firstName": "John",
@@ -72,6 +73,7 @@ Creates a new user, logs them in as the current user, and returns the current us
   * Headers:
     * Content-Type: application/json
   * Response Body:
+
 ```json
 {
   "id": 1,
@@ -87,6 +89,7 @@ Creates a new user, logs them in as the current user, and returns the current us
   * Headers:
     * Content-Type: application/json
   * Response Body:
+
 ```json
 {
   "message": "User already exists",
@@ -103,6 +106,7 @@ Creates a new user, logs them in as the current user, and returns the current us
   * Headers:
     * Content-Type: application/json
   * Response Body:
+
 ```json
 {
   "message": "Validation error",
@@ -202,6 +206,7 @@ Retrieve the user's profile information.
   * Headers:
     * Content-Type: application/json
   * Response Body:
+
 ```json
 {
   "id": 1,
