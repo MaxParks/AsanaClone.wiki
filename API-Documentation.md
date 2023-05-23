@@ -767,17 +767,22 @@ Retrieves all of the comments left on a specific task.
     "completed": false,
     "project_id": 1,
     "created_at": "2023-05-18T10:30:00Z"
-  },
-  {
-    "id": 2,
-    "name": "Task 2",
-    "description": "Description of Task 2",
-    "assigned_to": 3,
-    "due_date": "2023-05-22",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T11:45:00Z"
-  }
+    "updated_at": "2023-05-18T10:30:00Z",
+    "TaskComments": 
+         [ 
+        {
+           "id": 1,
+           "user_id": 1, 
+           "task_id": 1, 
+           "comment": "First comment :D"
+        },
+        {
+           "id": 2,
+           "user_id": 1, 
+           "task_id": 1, 
+           "comment": "Second comment :)))"
+         }
+  ]
 ]
 ```
 
