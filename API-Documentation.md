@@ -569,7 +569,7 @@ Retrieves a specific task by its ID.
      ]
   }
 ]
-  ```
+```
 
 * Error Response: Task not found
 
