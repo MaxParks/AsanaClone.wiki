@@ -74,7 +74,7 @@ As a user, I want the ability to update task details, such as the task name, des
 
 Acceptance Criteria:
 I should be able to access the task settings or edit mode.
-I should be able to modify the task name, description, due date.
+I should be able to modify the task name, description, due date and completion status.
 Changes should be saved and reflected in the task details.
 
 ## DELETE TASK:
