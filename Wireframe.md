@@ -1,1 +1,3 @@
-https://www.figma.com/file/m7bq1mzqRTt4e2S56fu3I9/Asana-Clone?type=design&node-id=0-1&t=9f3kX7UWxCwADaVK-0
+## Landing Page
+
+<img width="926" alt="Screenshot 2023-05-22 at 5 08 11 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/ac5104dd-27de-40f8-96c3-2fe4367b958d">
