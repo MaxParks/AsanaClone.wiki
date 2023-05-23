@@ -47,9 +47,11 @@ Acceptance Criteria:
 ## READ PROJECT:
 As a user, I want to be able to view all my projects and their associated tasks.
 
-Acceptance Criteria:
-I should have a dashboard or project list page where I can see all my projects.
-Clicking on a project should display the project details and its tasks.
+Acceptance Criteria: 
+* On the project overview, there should be a header with the project icon, project name, and a dropdown icon
+* The dropdown icon should list ‘Edit project details’ and ‘Delete project’
+* The main content section should have a div at the top with the project description on the left and the due date on the right
+* The tasks list component should be rendered below this with the relevant project’s tasks
 
 ## UPDATE PROJECT:
 As a user, I want the ability to update project details, such as the project name, description, and due date.
