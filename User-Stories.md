@@ -70,7 +70,7 @@ I should be able to access the list of user tasks from the My Tasks tab.
 Clicking on a task should display its details, such as name, description, due date, completion status.
 
 ## UPDATE TASK:
-As a user, I want the ability to update task details, such as the task name, description, completion status.
+As a user, I want the ability to update task details, such as the task name, description, due date and completion status.
 
 Acceptance Criteria:
 I should be able to access the task settings or edit mode.
