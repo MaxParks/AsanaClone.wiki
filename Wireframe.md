@@ -53,3 +53,17 @@
 
 ### Delete
 <img width="1016" alt="Screenshot 2023-05-22 at 6 36 59 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/b256bc3b-866d-4ed3-85e5-da784100cf65">
+
+## Teams
+### Create
+<img width="950" alt="Screenshot 2023-05-22 at 8 43 10 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/62c77c6d-a63e-44c0-92cc-9951497443de">
+
+### Read
+<img width="948" alt="Screenshot 2023-05-22 at 8 42 33 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/2b379264-3e3c-439f-86c0-2fd302ef3025">
+<img width="950" alt="Screenshot 2023-05-22 at 8 42 55 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/156f3c90-626e-4ece-bf1d-3ba69ff49b75">
+
+###Update
+<img width="948" alt="Screenshot 2023-05-22 at 8 44 07 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/c033bef7-2411-4284-97da-ed7474de5af3">
+
+### Delete
+<img width="950" alt="Screenshot 2023-05-22 at 8 43 24 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/fc1c2af0-e415-426e-b75b-1496861ae9b6">
