@@ -245,6 +245,8 @@ Retrieve the user's profile information.
     "description": "a cool project",
     "due_date": "07/01/2023",
     "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
+
   },
   {
     "id": 2,
@@ -774,6 +776,7 @@ Delete a specific task by its ID.
   "statusCode": 404
 }
 ```
+
 ## Create a new comment on task
 
 Creates a new comment on a specific task.
@@ -822,6 +825,37 @@ Creates a new comment on a specific task.
 }
 ```
 
+## Delete a comment on a Task
+
+Delete a comment from a specific task.
+
+* Require Authentication: Yes
+* Require Authorization: Yes
+
+* Request
+
+  * Method: DELETE
+  * URL: /api/tasks/:id/:commentId
+
+
+* Successful Response:
+
+  * Status Code: 204
+  * No response body is returned.
+
+* Error Response: Comment not found
+
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Response Body:
+
+```json
+{
+  "message": "Comment not found",
+  "statusCode": 404
+}
+```
 
 # Team Endpoints
 
@@ -889,6 +923,7 @@ Retrieves a specific team by it's ID.
   "name": "Team A",
   "description": "A cool team",
   "created_at": "2023-05-17T12:00:00Z"
+  "updated_at": "2023-05-18T10:30:00Z"
 }
 ```
 
