@@ -883,6 +883,7 @@ Retrieves all teams.
     {
       "id": 1,
       "name": "Team A",
+      "owner_id": 1, 
       "description": "A cool team",
       "created_at": "2023-05-17T12:00:00Z"
       "updated_at": "2023-05-18T10:30:00Z"
@@ -891,8 +892,9 @@ Retrieves all teams.
     {
       "id": 2,
       "name": "Team B",
+      "owner_id": 1, 
       "description": "Another cool team",
-      "created_at": "2023-05-18T10:30:00Z"\
+      "created_at": "2023-05-18T10:30:00Z"
       "updated_at": "2023-05-18T10:30:00Z"
     }
   ]
@@ -921,6 +923,7 @@ Retrieves a specific team by it's ID.
   {
   "id": 1,
   "name": "Team A",
+  "owner_id": 1, 
   "description": "A cool team",
   "created_at": "2023-05-17T12:00:00Z"
   "updated_at": "2023-05-18T10:30:00Z"
@@ -971,6 +974,7 @@ Creates a new team.
   {
     "id": 3,
     "name": "New Team",
+    "owner_id": 1, 
     "created_at": "2023-05-18T14:15:00Z",
     "updated_at": "2023-05-18T14:15:00Z"
   }
