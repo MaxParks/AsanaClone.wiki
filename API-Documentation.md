@@ -670,8 +670,8 @@ Creates a new task.
     "project_id": 1,
     "created_at": "2023-05-18T14:15:00Z"
     "updated_at": "2023-05-18T10:30:00Z"
-  }
-  ```
+    }
+    ```
 
   * Error Response: Invalid request body
 
@@ -679,12 +679,12 @@ Creates a new task.
     * Headers:
         * Content-Type: application/json
     * Response Body:
-```json
-{
-  "message": "Invalid request body",
-  "statusCode": 400
-}
-```
+    ```json
+    {
+      "message": "Invalid request body",
+      "statusCode": 400
+    }
+    ```
 
 
 ### Update a specific task by ID
