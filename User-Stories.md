@@ -38,7 +38,7 @@ Acceptance Criteria:
 I should have a dashboard or project list page where I can see all my projects.
 Clicking on a project should display the project details and its tasks.
 
-### UPDATE PROJECT:
+## UPDATE PROJECT:
 As a user, I want the ability to update project details, such as the project name, description, and due date.
 
 Acceptance Criteria:
@@ -46,7 +46,7 @@ I should be able to access the project settings or edit mode.
 I should be able to modify the project name, description, and due date.
 Changes should be saved and reflected in the project details.
 
-### DELETE PROJECT:
+## DELETE PROJECT:
 As a user, I want to be able to delete a project that is no longer needed.
 
 Acceptance Criteria:
