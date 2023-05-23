@@ -59,7 +59,7 @@ Confirming the deletion should permanently remove the project and its associated
 As a user, I want to create a new task within a project.
 
 Acceptance Criteria:
-I should be able to provide a task name, description, due date.
+I should be able to provide a task name, description, due date and user it is assigned to.
 After creation, the task should be visible in the project's task list.
 
 ## READ TASK:
