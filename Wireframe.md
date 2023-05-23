@@ -14,3 +14,8 @@
 
 ### Log Out
 <img width="1010" alt="Screenshot 2023-05-22 at 5 22 05 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/cdc8b189-72d4-4582-a81d-9d766dd895d4">
+
+## Project
+### Create
+<img width="1221" alt="Screenshot 2023-05-22 at 5 23 27 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/9ae8ebc5-789d-416f-8901-6c2a46c3b8f7">
+<img width="1220" alt="Screenshot 2023-05-22 at 5 23 37 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/083bdc88-8ae8-49a0-a968-ebd466ea5436">
