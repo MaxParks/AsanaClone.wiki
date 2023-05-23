@@ -1,4 +1,3 @@
-# User Stories:
 
 # User Authentication:
 
