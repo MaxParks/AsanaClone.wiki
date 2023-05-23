@@ -12,3 +12,5 @@
 ## Current User Home Page
 ![Image 5-22-23 at 5 13 PM](https://github.com/MaxParks/AsanaClone/assets/103895652/b4b20aa3-14b3-44bc-9582-74047a62ebd1)
 
+### Log Out
+<img width="1010" alt="Screenshot 2023-05-22 at 5 22 05 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/cdc8b189-72d4-4582-a81d-9d766dd895d4">
