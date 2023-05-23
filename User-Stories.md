@@ -25,6 +25,7 @@ After logging out, I should be redirected to the login page or a logged-out stat
 # Project Management:
 
 ## CREATE PROJECT:
+There should be a 
 As a user, I want to create a new project so that I can organize my tasks and collaborate with team members.
 
 Acceptance Criteria:
