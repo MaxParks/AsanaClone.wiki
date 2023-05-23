@@ -63,11 +63,11 @@ I should be able to provide a task name, description, due date.
 After creation, the task should be visible in the project's task list.
 
 ## READ TASK:
-As a user, I want to view all tasks within a project, including their details.
+As a user, I want to view all my tasks including their title and the due date.
 
 Acceptance Criteria:
-I should be able to access the project details and view the list of tasks.
-Clicking on a task should display its details, such as name, description, completion status.
+I should be able to access the list of user tasks from the My Tasks tab.
+Clicking on a task should display its details, such as name, description, due date, completion status.
 
 ## UPDATE TASK:
 As a user, I want the ability to update task details, such as the task name, description, completion status.
