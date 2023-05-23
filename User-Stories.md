@@ -67,10 +67,10 @@ As a user, I want to view all tasks within a project, including their details.
 
 Acceptance Criteria:
 I should be able to access the project details and view the list of tasks.
-Clicking on a task should display its details, such as name, description, due date.
+Clicking on a task should display its details, such as name, description, completion status.
 
 ## UPDATE TASK:
-As a user, I want the ability to update task details, such as the task name, description, due date.
+As a user, I want the ability to update task details, such as the task name, description, completion status.
 
 Acceptance Criteria:
 I should be able to access the task settings or edit mode.
