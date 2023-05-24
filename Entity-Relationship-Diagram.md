@@ -13,6 +13,7 @@
 
 ## User Relationships
 - One-to-Many: A user can own many projects (referenced by `owner_id` in the "projects" table)
+- One-to-Many: A user can be the owner of many tasks (referenced by `owner_id` in the "tasks" table)
 - One-to-Many: A user can be assigned to many tasks (referenced by `assigned_to` in the "tasks" table)
 - One-to-Many: A user can be the owner of many teams (referenced by `owner_id` in the "teams" table)
 - Many-to-Many: A user can be part of multiple teams, and a team can have multiple users. Relationship represented by the "user_team" table, which has foreign key references to both "users" and "teams" tables
@@ -52,7 +53,7 @@
 
 ## Task Relationships
 - One-to-Many: A task can be assigned to a user (referenced by `assigned_to`)
-- One-to-Many: A task can belongs to a user (referenced by `assigned_to`)
+- One-to-Many: A task belongs to a user (referenced by `owner_id`)
 - One-to-Many: A task belongs to a project (referenced by `project_id`)
 - One-to-Many: A task can have many comments made on it (referenced by `task_id` in the "task_comments" table)
 
