@@ -2,6 +2,7 @@
 
 <img width="926" alt="Screenshot 2023-05-22 at 5 08 11 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/ac5104dd-27de-40f8-96c3-2fe4367b958d">
 
+
 ## Login Modal
 <img width="927" alt="Screenshot 2023-05-22 at 5 08 18 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/c6d1a75b-fe3b-4a6f-8e98-ef3ce4d00d50">
 
@@ -67,4 +68,5 @@
 <img width="948" alt="Screenshot 2023-05-22 at 8 44 07 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/c033bef7-2411-4284-97da-ed7474de5af3">
 
 ### Delete
-<img width="950" alt="Screenshot 2023-05-22 at 8 43 24 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/fc1c2af0-e415-426e-b75b-1496861ae9b6">
+<img width="832" alt="Screenshot 2023-05-24 at 4 09 48 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/84e1f2c9-8d29-4535-b94a-d003fa695a3e">
+
