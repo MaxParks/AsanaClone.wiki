@@ -728,7 +728,7 @@ Updates a specific task by its ID.
       "created_at": "2023-05-18T10:30:00Z"
       "updated_at": "2023-05-18T10:30:00Z"
   }
-    ```
+  ```
 
   * Error Response: Task not found
 
@@ -737,12 +737,12 @@ Updates a specific task by its ID.
       * Content-Type: application/json
     * Response Body:
 
-```json
-{
-  "message": "Task not found",
-  "statusCode": 404
-}
-```
+   ```json
+   {
+     "message": "Task not found",
+     "statusCode": 404
+    }
+   ```
 
 ### Delete Task
 
@@ -769,12 +769,12 @@ Delete a specific task by its ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "message": "Task not found",
-  "statusCode": 404
-}
-```
+   ```json
+   {
+     "message": "Task not found",
+     "statusCode": 404
+   }
+   ```
 
 ### Create a new comment on task
 
@@ -788,6 +788,7 @@ Creates a new comment on a specific task.
   * Method: POST
   * URL: /api/tasks/:id
   * Body:
+
   ```json
   {
     "comment": "This is a new comment"
@@ -817,12 +818,12 @@ Creates a new comment on a specific task.
     * Headers:
         * Content-Type: application/json
     * Response Body:
-```json
-{
-  "message": "Invalid request body",
-  "statusCode": 400
-}
-```
+   ```json
+   {
+     "message": "Invalid request body",
+     "statusCode": 400
+   }
+   ```
 
 ### Delete a comment on a Task
 
@@ -849,12 +850,12 @@ Delete a comment from a specific task.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "message": "Comment not found",
-  "statusCode": 404
-}
-```
+   ```json
+   {
+     "message": "Comment not found",
+     "statusCode": 404
+   }
+   ```
 
 ## Team Endpoints
 
@@ -877,27 +878,26 @@ Retrieves all teams.
     * Content-Type: application/json
   * Response Body:
 
-```json
-  [
-    {
-      "id": 1,
-      "name": "Team A",
-      "owner_id": 1, 
-      "description": "A cool team",
-      "created_at": "2023-05-17T12:00:00Z"
-      "updated_at": "2023-05-18T10:30:00Z"
-
-    },
-    {
-      "id": 2,
-      "name": "Team B",
-      "owner_id": 1, 
-      "description": "Another cool team",
-      "created_at": "2023-05-18T10:30:00Z"
-      "updated_at": "2023-05-18T10:30:00Z"
-    }
-  ]
-```
+  ```json
+     [
+       {
+         "id": 1,
+         "name": "Team A",
+         "owner_id": 1, 
+         "description": "A cool team",
+         "created_at": "2023-05-17T12:00:00Z"
+         "updated_at": "2023-05-18T10:30:00Z"
+       },
+       {
+         "id": 2,
+         "name": "Team B",
+         "owner_id": 1, 
+         "description": "Another cool team",
+         "created_at": "2023-05-18T10:30:00Z"
+         "updated_at": "2023-05-18T10:30:00Z"
+       }
+     ]
+   ```
 
 ### Retrieve a specific team by ID
 
@@ -918,16 +918,16 @@ Retrieves a specific team by it's ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-  {
-  "id": 1,
-  "name": "Team A",
-  "owner_id": 1, 
-  "description": "A cool team",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
-}
-```
+   ```json
+     {
+     "id": 1,
+     "name": "Team A",
+     "owner_id": 1, 
+     "description": "A cool team",
+     "created_at": "2023-05-17T12:00:00Z"
+     "updated_at": "2023-05-18T10:30:00Z"
+   }
+   ```
 
 * Error Response: Team not found
 
