@@ -4,12 +4,17 @@ As a new user, I want to be able to sign up for an account so that I can access 
 
 Acceptance Criteria:
 
-* When logged out, I should see a "Sign up" button next to the "Log in" button.
-* Upon clicking the Sign Up button, a modal should appear.
-* The modal should include a form listing Email address and Password.
-* The "Sign up" button should be disabled when any field is empty.
-* Upon closing and reopening the sign-up modal, all fields are empty (all previously entered data has been cleared).
-* I should be able to see a button for sign up.
+* When logged out, I should see a "Get started" button next to the "Log in" button.
+* Upon clicking the Get started button, I should be directed to the first half of a form.
+* The page should include a form asking for the user's email.
+* The "Sign up" button should be disabled when the email field is empty
+* The email validation should check for the '@' symbol and a domain
+* There should be a red error message under the input if email does not pass validation
+* Clicking 'Sign Up' should direct user to the second half of the form
+* The page should ask for the user's first name, last name and password
+* All fields are required and the password must be at least 5 characters
+* The continue button should be disabled if fields do not have input
+* Upon clicking the 'ZenFlow' in the top left corner, user should be redirected back to the landing page
 * Upon successful sign-up, I should be logged in and redirected to the dashboard or home page.
 
 ## LOGIN:
@@ -17,9 +22,13 @@ As a registered user, I want to be able to log in to my account securely to acce
 
 Acceptance Criteria:
 
-* Upon clicking the "Log in" button or menu option, a modal pop-up should open that prompts for the Username and Password input boxes and a "Log in" button.
-* I should be able to enter my email and password to log in.
+* Upon clicking the "Log in" button, a modal pop-up should open that prompts for the Email Address and Password input boxes.
 * In the log-in modal, an extra link or button is available with the label "Demo User". Upon clicking this "Demo User" button, the user will be logged into the "demo" account.
+* Email must contain '@' and a domain and password must be at least 5 characters
+* Continue button should be disabled if fields are empty
+* I should be able to enter my email and password to log in.
+* If email does not exist in the database or the password is wrong, there should be an error message in red text that says 'Email and/or password credentials are invalid
+* If email or password does not pass validations, error messages should show below input after user tries to submit
 * After successful login, I should be redirected to the dashboard or home page.
 
 ## LOGOUT:
@@ -28,8 +37,8 @@ As a logged-in user, I want the ability to log out of my account to ensure the s
 
 Acceptance Criteria:
 
-* I should be able to click on a "Logout" button or link.
-* After logging out, I should be redirected to the login page or a logged-out state.
+* User profile in the navigation bar should have a dropdown menu containing full name, email, and a log out button
+* After logging out, I should be redirected to the landing page
 
 
 # Project Management:
