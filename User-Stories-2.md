@@ -44,49 +44,54 @@ Acceptance Criteria:
 # Project Management:
 
 ## CREATE PROJECT:
-
 As a user, I want to create a new project so that I can organize my tasks and collaborate with team members.
 
-Acceptance Criteria:
-
-* There should be a "Create Project" button that, when clicked, redirects the user to the create project page.
-* I should see a form and be able to provide a project name, select a team, add a description, and set a due date.
-* There should be a button on the form to create the project.
-* The button should be disabled if any entries are missing.
-* After creation, the project should be visible in the project list.
+Acceptance Criteria: 
+* There should be ‘Create Project’ buttons in the current user’s home page and the team overview
+* Upon clicking the ‘Create Project’ button, the user should be navigated to the first half of a form
+* The first part of the form should have a title ‘Create a new project’ and two inputs: ‘Project Name’ and ‘Select a Team’
+* Project name has validation: ‘Project name is required’
+* There should be a button ‘Continue’ that is disabled if validations are not met
+* This button should take you to another window that is the second part of the form
+* The second part of the form should have a title ‘Add the details’, a text area input ‘Project Description’, and a date input ‘Due Date’
+* The Project Description and Due Date inputs are not required
+* The due date input should have validations: ‘Must be in MM/DD/YYYY format’ and ‘Date cannot be in the past’
+* There should be a button at the bottom of the form that says ‘Go to project’
+* All validation messages should show under each field in red text
+* After creation, should redirect to the project overview 
+* The project should now be visible in the project list
 
 ## READ PROJECT:
-
 As a user, I want to be able to view all my projects and their associated tasks.
 
-Acceptance Criteria:
-
-* I should be able to click on a project on my dashboard or home page.
-* Clicking on a project should display the project details and its tasks.
-* I should be able to see the project description, due date, tasks, to-do list, and completed list.
+Acceptance Criteria: 
+* On the project overview, there should be a header with the project icon and project name
+* If I am the owner of the project, I should see a dropdown icon
+    * The dropdown icon should list ‘Edit project details’ and ‘Delete project’
+* The main content section should have a div at the top with the project description on the left and the due date on the right
+* The tasks list component should be rendered below this with the relevant project’s tasks
 
 ## UPDATE PROJECT:
+As a owner of a project, I want the ability to update project details, such as the project name, description, and due date.
 
-As a user, I want the ability to update project details, such as the project name, description, and due date.
-
-Acceptance Criteria:
-
-* I should be able to click a drop-down or button to enter the edit mode for a project.
-* A modal should appear with a form to edit my project name, description, due date, and team.
-* I should see a Save button at the bottom of the form that, when clicked, redirects the user back to the project page.
-* On successful update, the user should see the updated information on the project.
-* The Save button is disabled if no changes have been made, and clicking anywhere else but the modal will close the update/edit modal, resetting any unsaved information if opened again.
+Acceptance Criteria: 
+* I should be able to click the ‘Edit project details’ button from the dropdown
+* There should be a modal with a title of ‘Project Details’
+* There should be inputs ‘Name’,  ‘Due date’, and ‘Description’
+* The user should not be able to edit the team or owner
+* Name and description should be required
+* When changes are saved, the updated details should be reflected in the project overview
 
 ## DELETE PROJECT:
-
-As a user, I want to be able to delete a project that is no longer needed.
+As a owner of a project, I want to be able to delete a project that is no longer needed.
 
 Acceptance Criteria:
-
-* There should be a drop-down on the project page with a "Delete Project" button.
-* Once the "Delete Project" button is clicked, the user should see a modal pop-up stating, "Are you sure you want to delete project name?" along with any tasks associated with it.
-* The delete modal should include "Cancel" and "Delete" buttons.
-* Once the "Delete" button is clicked, the user is redirected to the dashboard or home page, and that project and its tasks are no longer available and are deleted.
+* I should be able to click the ‘Delete project’ button from the dropdown
+* A modal should pop up with the title ‘Delete the “project name” project?’
+*  There should be a message warning that all associated tasks will be deleted
+* There should be cancel and delete buttons
+* Confirming the deletion should permanently remove the project and its associated tasks
+* Deleting should redirect to the current user’s home page
 
 #Task Management:
 
