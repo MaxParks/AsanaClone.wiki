@@ -45,7 +45,7 @@
 | assigned_to  | integer   | references users(id)                       |
 | due_date     | date      |                                            |
 | completed    | boolean   |                                            |
-| project_id   | integer   | references projects(id)                    |
+| project_id   | integer   | not null, references projects(id)          |
 | created_at   | timestamp | not null                                   |
 | updated_at   | timestamp | not null                                   |
 
@@ -73,8 +73,8 @@
 | Column Name | Data Type | Details                                    |
 |-------------|-----------|--------------------------------------------|
 | id          | integer   | not null, primary key                      |
-| user_id     | integer   | references users(id)                       |
-| team_id     | integer   | references teams(id)                       |
+| user_id     | integer   | not null, references users(id)             |
+| team_id     | integer   | not null, references teams(id)             |
 
 ## User-Team Relationships
 - Many-to-Many: The "user_team" table represents the association between users and teams. It has foreign key references to both "users" and "teams" tables
@@ -84,9 +84,9 @@
 | Column Name | Data Type | Details                                    |
 |-------------|-----------|--------------------------------------------|
 | id          | integer   | not null, primary key                      |
-| user_id     | integer   | references users(id)                       |
-| task_id     | integer   | references tasks(id)                       |
-| comment     | varchar   |                                            |
+| user_id     | integer   | not null, references users(id)             |
+| task_id     | integer   | not null, references tasks(id)             |
+| comment     | varchar   | not null                                   |
 | created_at  | timestamp | not null                                   |
 
 ## Task Comment Relationships
