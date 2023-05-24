@@ -97,15 +97,22 @@ Acceptance Criteria:
 
 ## CREATE TASK:
 
-As a user, I want to create a new task within a project.
+As a team member in a project, I want to create a new task within a project.
 
 Acceptance Criteria:
 
-* On the project screen, there should be an "Add Task" button.
-* Once the "Add Task" button is clicked, a modal should appear.
-* The modal should have a form including task name, assigned user, project, due date, and description.
-* There should be a button on the modal to create the task, which is disabled when the form is missing input.
-* After creation, the task should be visible in the project's task list.
+* On the home page, there should be an "Click here to add a task..." button in the 'My Tasks' section
+* On the project overview, there should be an "Add Task" button
+* Once the "Add Task" button is clicked, a modal should appear
+* The modal should have a form with a title of 'New Task' and fields including task name, assigned user, project, due date, and description
+* The project input should drop down all projects associated with the user
+* Assignee's should drop down all team members in a project. If no project has been selected yet, the field should not be editable
+* Project is the only required field
+* The due date should be in MM/DD/YYYY format
+* There should be a button on the modal to create the task, which is disabled when the form is missing the project input.
+* After creation, the task should be visible in the project's task list
+* After creation, the task should be visible in the 'My Tasks' home page overview if the due date is today
+* After creation, the task should be visible in the 'My Tasks' overview
 
 ## READ TASK:
 
@@ -113,8 +120,10 @@ As a user, I want to view all my tasks, including their title and due date.
 
 Acceptance Criteria:
 
-* The user should be able to click the "My Tasks" button on the navbar and be redirected to the tasks page.
-* The tasks page should show task name, to-do list, completed list, due date, and an "Add Task" button for all tasks.
+* The user should be able to click the "My Tasks" button on the sidebar and be redirected to the tasks page
+* The tasks page should show a navigation bar titled 'My Tasks' with main content featuring a to-do list and a collapsed done list
+* The table should include the task name and due date
+* All tasks should have three dots on the far right to edit or delete
 
 ## UPDATE TASK:
 
