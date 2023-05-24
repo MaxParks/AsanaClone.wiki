@@ -2,7 +2,7 @@
 
 
 
-##  USER AUTHENTICATION AND AUTHORIZATION
+##  User Authentication and Authorization
 ### All endpoints that require authentication
 
 All endpoints that require a current user to be logged in.
