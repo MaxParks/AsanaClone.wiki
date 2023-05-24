@@ -40,6 +40,7 @@
 | Column Name  | Data Type | Details                                    |
 |--------------|-----------|--------------------------------------------|
 | id           | integer   | not null, primary key                      |
+| owner_id     | integer   | not null, references users(id)             |
 | name         | varchar   | not null                                   |
 | description  | varchar   |                                            |
 | assigned_to  | integer   | references users(id)                       |
@@ -50,8 +51,9 @@
 | updated_at   | timestamp | not null                                   |
 
 ## Task Relationships
-- One-to-Many: A task can be assigned to a user (referenced by `assigned_to`), pointing to the "users" table
-- One-to-Many: A task belongs to a project (referenced by `project_id`), pointing to the "projects" table
+- One-to-Many: A task can be assigned to a user (referenced by `assigned_to`)
+- One-to-Many: A task can belongs to a user (referenced by `assigned_to`)
+- One-to-Many: A task belongs to a project (referenced by `project_id`)
 - One-to-Many: A task can have many comments made on it (referenced by `task_id` in the "task_comments" table)
 
 ## `teams`
