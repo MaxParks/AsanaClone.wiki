@@ -58,7 +58,7 @@
 
 ## Teams
 ### Create
-<img width="950" alt="Screenshot 2023-05-22 at 8 43 10 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/62c77c6d-a63e-44c0-92cc-9951497443de">
+<img width="745" alt="Screenshot 2023-05-24 at 4 46 33 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/92f24644-c240-42b0-a074-74a8c1e938d1">
 
 ### Read
 <img width="948" alt="Screenshot 2023-05-22 at 8 42 33 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/2b379264-3e3c-439f-86c0-2fd302ef3025">
