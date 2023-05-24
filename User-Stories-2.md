@@ -96,7 +96,6 @@ Acceptance Criteria:
 #Task Management:
 
 ## CREATE TASK:
-
 As a team member in a project, I want to create a new task within a project.
 
 Acceptance Criteria:
@@ -115,7 +114,6 @@ Acceptance Criteria:
 * After creation, the task should be visible in the 'My Tasks' overview
 
 ## READ TASK:
-
 As a user, I want to view all my tasks, including their title and due date.
 
 Acceptance Criteria:
@@ -126,12 +124,11 @@ Acceptance Criteria:
 * All tasks should have three dots on the far right to edit or delete
 
 ## UPDATE TASK:
-
 As a user, I want the ability to update task details, such as the task name, description, due date, and completion status.
 
 Acceptance Criteria:
 
-* The user should be able to click on a task and see a pop-up for editing task details.
+* The user should be able to click on the three dots on a task to edit
 * Once the "Edit Task Details" button has been clicked, a modal with a form will appear.
 * The edit task details form will include task name, assigned member, due date, description, and a button for saving the update.
 * The save button will be disabled if no changes have been made.
@@ -195,6 +192,7 @@ Acceptance Criteria:
 * On the modal, the user should see "Cancel" and "Delete" buttons.
 * If the "Delete" button is clicked, the team is deleted, and the user is redirected to the dashboard or home page.
 * Clicking anywhere outside the modal will close the modal.
+* Deleting a team should not delete the associated projects, but reassign all tasks to the owner of the project
 
 ##Task Comments:
 
