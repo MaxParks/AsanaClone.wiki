@@ -8,6 +8,18 @@
 > * teams: {}
 * }
 
+## After Logging In and on homepage
+* state: {
+* session: { user: {userId: int, email: string, }}
+* projects: {projects:{projectId:{id:int,owner_id:int,team_id:int,name:string,due_date:string,description:string,created_at:string,updated_at:string},projectId:{id:int,owner_id:int,team_id:int,name:string,due_date:string,description:string,created_at:string,updated_at:string}
+* teams: {teams:{teamId:{id:int,name:string,created_at:string,updated_at:string},teamId:{id:int,name:string,created_at:string,updated_at:string}
+* tasks: {tasks:{taskId:{id:int,name:string,description:string,assigned_to:int,due_date:string,completed:boolean,project_id:int,created_at:string,updated_at:string},taskId:{id:int,name:string,description:string,assigned_to:int,due_date:string,completed:boolean,project_id:int,created_at:string,updated_at:string}
+* comments: {}
+* user-team: {}
+* }
+
+
+
 ## User Slice:
 
 * users: An object representing the users in the system. The user ID is used as the key, and each user object includes properties such as id, firstName, lastName, password, email, and created_at.
