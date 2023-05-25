@@ -1,5 +1,5 @@
 # User Authentication:
-## SIGN UP:
+## Sign Up:
 As a new user, I want to be able to sign up for an account so that I can access the project management features.
 
 Acceptance Criteria:
@@ -17,7 +17,7 @@ Acceptance Criteria:
 * Upon clicking the 'ZenFlow' in the top left corner, user should be redirected back to the landing page
 * Upon successful sign-up, I should be logged in and redirected to the dashboard or home page.
 
-## LOGIN:
+## Log in:
 As a registered user, I want to be able to log in to my account securely to access my projects and tasks.
 
 Acceptance Criteria:
@@ -31,15 +31,13 @@ Acceptance Criteria:
 * If email or password does not pass validations, error messages should show below input after user tries to submit
 * After successful login, I should be redirected to the dashboard or home page.
 
-## LOGOUT:
-
+## Log out:
 As a logged-in user, I want the ability to log out of my account to ensure the security of my information.
 
 Acceptance Criteria:
 
 * User profile in the navigation bar should have a dropdown menu containing full name, email, and a log out button
 * After logging out, I should be redirected to the landing page
-
 
 # Project:
 ## Create:
@@ -92,7 +90,7 @@ Acceptance Criteria:
 * Confirming the deletion should permanently remove the project and its associated tasks
 * Deleting should redirect to the current user’s home page
 
-#Task:
+# Task:
 ## Create:
 As a team member in a project, I want to create a new task within a project.
 
