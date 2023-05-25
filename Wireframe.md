@@ -39,7 +39,7 @@
 <img width="715" alt="Screenshot 2023-05-22 at 5 59 24 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/75cd741f-8a4a-4fcf-8879-b5510734de34">
 
 ### Read
-![Image 5-25-23 at 11 55 AM](https://github.com/MaxParks/AsanaClone/assets/103895652/28817035-4b59-4b8f-acdd-92f27bbec2e3)
+
 <img width="670" alt="Screenshot 2023-05-24 at 4 50 31 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/d0156c57-4c6c-48d0-ab0a-118fb44eaad6">
 
 
@@ -62,7 +62,7 @@
 <img width="745" alt="Screenshot 2023-05-24 at 4 46 33 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/92f24644-c240-42b0-a074-74a8c1e938d1">
 
 ### Read
-<img width="948" alt="Screenshot 2023-05-22 at 8 42 33 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/2b379264-3e3c-439f-86c0-2fd302ef3025">
+![Image 5-25-23 at 11 55 AM](https://github.com/MaxParks/AsanaClone/assets/103895652/28817035-4b59-4b8f-acdd-92f27bbec2e3)
 <img width="950" alt="Screenshot 2023-05-22 at 8 42 55 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/156f3c90-626e-4ece-bf1d-3ba69ff49b75">
 
 ### Update
