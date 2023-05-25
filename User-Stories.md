@@ -133,11 +133,11 @@ Acceptance Criteria:
 * If you are not the owner of a task, you should not see the three dots to edit or delete
 
 ## Update:
-As the owner of a task, I want the ability to update task details, such as the task name, assignee, description, and the due date.
+As the owner of a task or the owner of the associated project, I want the ability to update task details, such as the task name, assignee, description, and the due date.
 
 Acceptance Criteria:
 
-* The owner of a task should be able to click on the three dots on a task to edit
+* The owner of the task or the associated project should be able to click on the three dots on a task to edit
 * Once the "Edit Task Details" button has been clicked, a modal with a form will appear.
 * The edit task details form will include task name, assigned member, due date, description, and a button for saving the update.
 * The assignee should drop down all team members in the associated project
@@ -146,11 +146,11 @@ Acceptance Criteria:
 
 ## Delete:
 
-As the owner of a task, I want to be able to delete a task that is no longer relevant or needed.
+As the owner of a task or the owner of the associated project, I want to be able to delete a task that is no longer relevant or needed.
 
 Acceptance Criteria:
 
-* The owner of a task should see a drop-down menu including "Edit Task Details" and "Delete Task".
+* The owner of a task or the owner of the associated project should see a drop-down menu including "Edit Task Details" and "Delete Task".
 * If the user clicks "Delete Task", a modal will appear asking the user if they are sure they want to delete the task, along with "Delete" and "Cancel" buttons.
 * If the user clicks the "Delete" button, the task will be deleted, and the user will be redirected to the tasks or project page.
 
