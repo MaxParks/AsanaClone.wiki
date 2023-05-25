@@ -81,10 +81,10 @@ Acceptance Criteria:
 * The tasks list component should be rendered below this with the relevant project’s tasks
 
 ## Update:
-As a owner of a project, I want the ability to update project details, such as the project name, description, and due date.
+As a owner of a project or the owner of the associated team, I want the ability to update project details, such as the project name, description, and due date.
 
 Acceptance Criteria: 
-* I should be able to click the ‘Edit project details’ button from the dropdown
+* As a owner of a project or the owner of the associated team, I should be able to click the ‘Edit project details’ button from the dropdown
 * There should be a modal with a title of ‘Project Details’
 * There should be inputs ‘Name’,  ‘Due date’, and ‘Description’
 * The user should not be able to edit the team or owner
@@ -92,10 +92,10 @@ Acceptance Criteria:
 * When changes are saved, the updated details should be reflected in the project overview
 
 ## Delete:
-As a owner of a project, I want to be able to delete a project that is no longer needed.
+As a owner of a project or the owner of the associated team,, I want to be able to delete a project that is no longer needed.
 
 Acceptance Criteria:
-* I should be able to click the ‘Delete project’ button from the dropdown
+* As a owner of a project or the owner of the associated team, I should be able to click the ‘Delete project’ button from the dropdown
 * A modal should pop up with the title ‘Delete the “project name” project?’
 *  There should be a message warning that all associated tasks will be deleted
 * There should be cancel and delete buttons
