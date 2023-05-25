@@ -110,39 +110,41 @@ Acceptance Criteria:
 * The due date should be in MM/DD/YYYY format
 * There should be a button on the modal to create the task, which is disabled when the form is missing the project input.
 * After creation, the task should be visible in the project's task list
-* After creation, the task should be visible in the 'My Tasks' home page overview if the due date is today
-* After creation, the task should be visible in the 'My Tasks' overview
+* After creation, the task should be visible in the 'My Tasks' home page overview of the person it was assigned to if the due date is today
+* After creation, the task should be visible in the 'My Tasks' overview of the person it was assigned to
 
 ## READ TASK:
-As a user, I want to view all my tasks, including their title and due date.
+As a user, I want to view all my tasks, including their name, associated project, and due date.
 
 Acceptance Criteria:
 
 * The user should be able to click the "My Tasks" button on the sidebar and be redirected to the tasks page
 * The tasks page should show a navigation bar titled 'My Tasks' with main content featuring a to-do list and a collapsed done list
-* The table should include the task name and due date
-* All tasks should have three dots on the far right to edit or delete
+* The table should include the task name, the project associated, and the due date (if there is one)
+* If you are the owner of a task, you should have three dots on the far right to edit or delete the task
+* If you are not the owner of a task, you should not see the three dots to edit or delete
 
 ## UPDATE TASK:
-As a user, I want the ability to update task details, such as the task name, description, due date, and completion status.
+As the owner of a task, I want the ability to update task details, such as the task name, assignee, description, and the due date.
 
 Acceptance Criteria:
 
-* The user should be able to click on the three dots on a task to edit
+* The owner of a task should be able to click on the three dots on a task to edit
 * Once the "Edit Task Details" button has been clicked, a modal with a form will appear.
 * The edit task details form will include task name, assigned member, due date, description, and a button for saving the update.
-* The save button will be disabled if no changes have been made.
+* The assignee should drop down all team members in the associated project
+* If the user tries to save without a name, a red error message will appear
 * Once the user clicks the save button, the modal will close, and the newly updated information will be shown.
 
 ## DELETE TASK:
 
-As a user, I want to be able to delete a task that is no longer relevant or needed.
+As the owner of a task, I want to be able to delete a task that is no longer relevant or needed.
 
 Acceptance Criteria:
 
-* The user should see a drop-down menu including "Edit Task Details" and "Delete Task".
+* The owner of a task should see a drop-down menu including "Edit Task Details" and "Delete Task".
 * If the user clicks "Delete Task", a modal will appear asking the user if they are sure they want to delete the task, along with "Delete" and "Cancel" buttons.
-* If the user clicks the "Delete" button, the task will be deleted, and the user will be redirected to the tasks page.
+* If the user clicks the "Delete" button, the task will be deleted, and the user will be redirected to the tasks or project page.
 
 # Team Management:
 
@@ -152,12 +154,12 @@ As a user, I want to create a new team to collaborate with specific members.
 
 Acceptance Criteria:
 
-* The user should see a "Teams" list on their navbar that has an "Add" button.
+* The user should see a "Teams" list on their side bar that has an "Add" button.
 * When the "Add" button is clicked, a modal should pop up with a form.
 * The form should include a team name and the ability to add team members by entering their email addresses.
 * The modal should have "Create Team" and "Cancel" buttons.
 * Once the "Create Team" button is clicked, the user is redirected to the new team page.
-* If the "Cancel" button is clicked, the team is not created.
+* If the "Cancel" button is clicked, the modal gets closed and no team is created.
 
 ## READ TEAM:
 
@@ -167,32 +169,36 @@ Acceptance Criteria:
 
 * As a user, I should be able to click on a team in my "Teams" drop-down and be redirected to that team's page.
 * On the team's page, I should see its members and projects.
-* I should see the team name at the top of the screen with a drop-down that includes buttons to update and delete.
+* I should see the team name at the top of the screen.
+* As a user, I should be able to create a new project from this overview
+* If I am the owner of the team, I should see icons to add team members
+* If I am the owner, I should see a dropdown menu to delete the team
 
 ## UPDATE TEAM:
 
-As a team creator, I want the ability to update the associated members of a team or delete a team.
+As the owner of a team, I want the ability to update the associated members of a team or delete a team.
 
 Acceptance Criteria:
 
 * As a team creator, I should see a button to add new team members.
 * Once the "Add Members" button is clicked, a modal should appear with a form.
-* The form should include an input for email addresses and a "Send" button at the bottom.
-* Clicking anywhere outside of the modal will close the modal and reset its contents if opened again.
-* Once the "Send" button is clicked on the modal, the modal is closed, and the user is back on the team page.
+* The form should include an input for email addresses and a "Save" button at the bottom.
+* Clicking anywhere outside of the modal will close the modal and refresh the inputs
+* Once the "Save" button is clicked on the modal, the modal is closed, and the user is back on the team page.
 
 ## DELETE TEAM:
 
-As a team creator, I want to be able to delete a team that is no longer needed.
+As the owner of a team, I want to be able to delete a team that is no longer needed.
 
 Acceptance Criteria:
 
-* As a team creator, I should see a drop-down on the team page that includes a button to delete the team.
+* As an owner, I should see a drop-down on the team page that includes a button to delete the team.
 * If the "Delete Team" button is clicked, a modal will appear asking if the user is sure they want to delete the team.
 * On the modal, the user should see "Cancel" and "Delete" buttons.
 * If the "Delete" button is clicked, the team is deleted, and the user is redirected to the dashboard or home page.
 * Clicking anywhere outside the modal will close the modal.
 * Deleting a team should not delete the associated projects, but reassign all tasks to the owner of the project
+* Project will no longer be associated with a team and be on the user's side bars still
 
 ##Task Comments:
 
@@ -202,20 +208,19 @@ As a user, I want to create a comment on a task to provide feedback or collabora
 
 Acceptance Criteria:
 
-* As a user, I should see an "Add Comment" button on the tasks page.
-* Clicking the "Add Comment" button should open a modal with the task details, such as task name, assigned user name, due date, description, and comments.
-* The user should see a text area where they can input their comment details and an "Add" button.
-* Upon clicking the "Add" button, the comment is added to the task, and the user should be able to see it in the modal.
+* As a user, I should be able to click on any task and open it's details and comments
+* There should be a text area at the top of the comments where the user can type a comment and send it
+* The new comment should appear at the top of the comments list
+* The comments section should be a max height and scrollable
 
 ## DELETE COMMENT:
-
 As a user, I want to be able to delete my comments on tasks.
 
 Acceptance Criteria:
 
-* The user should be able to click the "Comments" button and open a modal with the task details, such as task name, assigned user name, due date, description, and comments.
-* Upon hovering over their owned comment, the user should see a "Delete Comment" button.
-* Clicking the "Delete Comment" button will delete the comment, and the user should see the comment deleted in the modal.
+* Upon hovering over their owned comment, the user should see a "x" button
+* Clicking the "x" button will make a 'Delete Comment' button appear
+* If the user delete's the comment, it will disappear from the tasks comments
 
 # User-Friendly Interface:
 
