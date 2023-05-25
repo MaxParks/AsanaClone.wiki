@@ -10,20 +10,116 @@
 
 ## After Logging In and on homepage
 * state: {
-* session: { user: {userId: int, firstName: string, lastName: string, email: string, }}
-* projects: {projects:{projectId:{id: int, owner_id: int, team_id: int, name: string, due_date: string,description: string}, projectId:{id:int, owner_id: int, team_id: int, name: string, due_date: string, description: string,}
-* teams: [{teams:{teamId:{id: int, name: string, owner_id: int},teamId:{id: int, name: string, owner_id: int}](teams: {teamId: {id: int, name: string, owner_id: int, members: [{id: int, name: string}, {id: int, name: string}]}, teamId: {id: int, name: string, owner_id: int, members: [{id: int, name: string}, {id: int, name: string}]}
-* tasks: {tasks:{taskId: {id: int, name: string, description: string, assigned_to: int, due_date: string, completed: boolean, project_id: int}, taskId: {id: int, name: string, description: string, assigned_to: int, due_date: string, completed: boolean, project_id: int}
+*   session: {
+    user: {
+      userId: int,
+      firstName: string,
+      lastName: string,
+      email: string
+    }
+  },
+*   projects: {
+    projectId: {
+      id: int,
+      owner_id: int,
+      team_id: int,
+      name: string,
+      due_date: string,
+      description: string
+    },
+    projectId: {
+      id: int,
+      owner_id: int,
+      team_id: int,
+      name: string,
+      due_date: string,
+      description: string
+    }
+  },
+*   teams: {
+    teamId: {
+      id: int,
+      name: string,
+      owner_id: int,
+      members: [{id: int, name: string}, {id: int, name: string}]}
+    },
+    teamId: {
+      id: int,
+      name: string,
+      owner_id: int,
+      members: [{id: int, name: string}, {id: int, name: string}]}
+    }
+  },
+*   tasks: {
+    taskId: {
+      id: int,
+      name: string,
+      description: string,
+      assigned_to: int,
+      due_date: string,
+      completed: boolean,
+      project_id: int
+    },
+    taskId: {
+      id: int,
+      name: string,
+      description: string,
+      assigned_to: int,
+      due_date: string,
+      completed: boolean,
+      project_id: int
+    }
+  },
+*  comments: {},
+*  user_team: {}
+}
 
-* comments: {}
-* user-team: {}
-* }
 
 ## Clicking on a project
 * state: {
-* session: { user: {userId: int, firstName: string, lastName: string, email: string, }}
-* project: {project:{projectId:{id: int, owner_id: int, team_id: int, name: string, due_date: string,description: string}
-* tasks: {tasks:{taskId: {id: int, name: string, assigned_to: int, due_date: string, completed: boolean, project_id: int}, taskId: {id: int, name: string, assigned_to: int, due_date: string, completed: boolean, project_id: int}
+*   session: {
+    user: {
+      userId: int,
+      firstName: string,
+      lastName: string,
+      email: string
+    }
+  },
+*   project: {
+    projectId: {
+      id: int,
+      owner_id: int,
+      team_id: int,
+      name: string,
+      due_date: string,
+      description: string
+    },
+* teams: {
+    teamId: {
+      id: int,
+      name: string,
+      owner_id: int,
+      members: [{id: int, name: string}, {id: int, name: string}]}
+    },
+* tasks: {
+    taskId: {
+      id: int,
+      name: string,
+      assigned_to: int,
+      due_date: string,
+      completed: boolean,
+      project_id: int
+    },
+    taskId: {
+      id: int,
+      name: string,
+      assigned_to: int,
+      due_date: string,
+      completed: boolean,
+      project_id: int
+    }
+  },
+
 ## User Slice:
 
 * users: An object representing the users in the system. The user ID is used as the key, and each user object includes properties such as id, firstName, lastName, password, email, and created_at.
