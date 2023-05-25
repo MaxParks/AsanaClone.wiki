@@ -6,6 +6,8 @@
 > * tasks: {}
 > * projects: {}
 > * teams: {}
+> * comments: {}
+> * user_team: {}
 * }
 
 ## After Logging In and on homepage
