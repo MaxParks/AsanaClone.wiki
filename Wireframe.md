@@ -39,7 +39,7 @@
 <img width="715" alt="Screenshot 2023-05-22 at 5 59 24 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/75cd741f-8a4a-4fcf-8879-b5510734de34">
 
 ### Read
-
+<img width="1135" alt="Screenshot 2023-05-25 at 12 32 20 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/28b62005-966a-411a-97fc-14742040851f">
 <img width="670" alt="Screenshot 2023-05-24 at 4 50 31 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/d0156c57-4c6c-48d0-ab0a-118fb44eaad6">
 
 
