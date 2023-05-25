@@ -39,6 +39,18 @@ Acceptance Criteria:
 * User profile in the navigation bar should have a dropdown menu containing full name, email, and a log out button
 * After logging out, I should be redirected to the landing page
 
+## Home page:
+As a logged in user, I should have a home page that gives me an overview of my current tasks and projects
+
+Acceptance Criteria:
+* The navigation bar should say 'Home'
+* The home page should greet the user and display the current date 
+* I should see an overview of the tasks that I have due today
+* Any completed tasks' checkmark should be green
+* I should be able to add a task from this section
+* I should see an overview of my current projects
+* I should be able to add a project from this section
+
 # Project:
 ## Create:
 As a user, I want to create a new project so that I can organize my tasks and collaborate with team members.
