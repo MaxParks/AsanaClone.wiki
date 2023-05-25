@@ -1,7 +1,8 @@
 # Asana Clone
 
-##  User Authentication and Authorization
 
+
+##  User Authentication and Authorization
 ### All endpoints that require authentication
 
 All endpoints that require a current user to be logged in.
@@ -206,14 +207,14 @@ Retrieve the user's profile information.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "firstName": "John",
-  "lastName": "Smith",
-  "email": "john.smith@gmail.com"
-}
-```
+    ```json
+    {
+    "id": 1,
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith@gmail.com"
+    }
+    ```
 
 ## Project Endpoints
 ### Retrieve All Projects
@@ -234,31 +235,31 @@ Retrieve the user's profile information.
     * Content-Type: application/json
   * Response Body:
 
-```json
-[
-  {
-    "id": 1,
-    "owner_id": 1,
-    "team_id": 1,
-    "name": "Project A",
-    "description": "a cool project",
-    "due_date": "07/01/2023",
-    "created_at": "2023-05-17T12:00:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    [
+    {
+        "id": 1,
+        "owner_id": 1,
+        "team_id": 1,
+        "name": "Project A",
+        "description": "a cool project",
+        "due_date": "07/01/2023",
+        "created_at": "2023-05-17T12:00:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
 
-  },
-  {
-    "id": 2,
-    "owner_id": 2,
-    "team_id": 1,
-    "name": "Project B",
-    "description": "a bad project",
-    "due_date": "08/22/2023",
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
-  }
-]
-```
+    },
+    {
+        "id": 2,
+        "owner_id": 2,
+        "team_id": 1,
+        "name": "Project B",
+        "description": "a bad project",
+        "due_date": "08/22/2023",
+        "created_at": "2023-05-18T10:30:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ]
+    ```
 
 ### Retrieve Projects owned by the Current User
 
@@ -279,19 +280,19 @@ Retrieve projects owned by the current User.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    {
+    "id": 1,
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "Project A",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
 
-}
-```
+    }
+    ```
 
 ### Retrieve Project by ID
 
@@ -312,30 +313,30 @@ Retrieve a specific project by its ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
-}
-```
+    ```json
+    {
+    "id": 1,
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "Project A",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ```
 * Error Response: Project not found
 
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "message": "Project not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Project not found",
+    "statusCode": 404
+    }
+    ```
 
 ### Create New Project
 
@@ -352,15 +353,15 @@ Create a new project.
     * Content-Type: application/json
   * Body:
 
-```json
-{
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-}
-```
+    ```json
+    {
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "Project A",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    }
+    ```
 * Successful Response:
 
   * Status Code: 201
@@ -368,19 +369,19 @@ Create a new project.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    {
+    "id": 1,
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "Project A",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
 
-}
-```
+    }
+    ```
 * Error Response: Invalid request body
 
   * Status Code: 400
@@ -388,12 +389,12 @@ Create a new project.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "message": "Invalid request body",
-  "statusCode": 400
-}
-```
+    ```json
+    {
+    "message": "Invalid request body",
+    "statusCode": 400
+    }
+    ```
 ### Update Project
 
 Update a specific project by its ID.
@@ -409,13 +410,13 @@ Update a specific project by its ID.
       * Content-Type: application/json
   * Body:
 
-```json
-{
-  "name": "New Project Name",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-}
-```
+    ```json
+    {
+    "name": "New Project Name",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    }
+    ```
 * Successful Response:
 
   * Status Code: 200
@@ -423,19 +424,19 @@ Update a specific project by its ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "New Project Name",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    {
+    "id": 1,
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "New Project Name",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
 
-}
-```
+    }
+    ```
 * Error Response: Project not found
 
   * Status Code: 404
@@ -443,12 +444,12 @@ Update a specific project by its ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "message": "Project not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Project not found",
+    "statusCode": 404
+    }
+    ```
 
 ### Delete Project
 
@@ -468,10 +469,11 @@ Delete a specific project by its ID.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "message": "Successfully Deleted."
-```
+    ```json
+    {
+    "message": "Successfully Deleted."
+    }
+    ```
 
 * Error Response: Project not found
 
@@ -479,12 +481,12 @@ Delete a specific project by its ID.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "message": "Project not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Project not found",
+    "statusCode": 404
+    }
+    ```
 
 ## Task Endpoints
 ### Retrieve all tasks
@@ -505,33 +507,33 @@ Retrieves all tasks.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-[
-  {
-    "id": 1,
-    "name": "Task 1",
-    "description": "Description of Task 1",
-    "assigned_to": 2,
-    "due_date": "2023-05-20",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    [
+    {
+        "id": 1,
+        "name": "Task 1",
+        "description": "Description of Task 1",
+        "assigned_to": 2,
+        "due_date": "2023-05-20",
+        "completed": false,
+        "project_id": 1,
+        "created_at": "2023-05-18T10:30:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
 
-  },
-  {
-    "id": 2,
-    "name": "Task 2",
-    "description": "Description of Task 2",
-    "assigned_to": 3,
-    "due_date": "2023-05-22",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T11:45:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
-  }
-]
-```
+    },
+    {
+        "id": 2,
+        "name": "Task 2",
+        "description": "Description of Task 2",
+        "assigned_to": 3,
+        "due_date": "2023-05-22",
+        "completed": false,
+        "project_id": 1,
+        "created_at": "2023-05-18T11:45:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ]
+    ```
 
 ### Retrieve a specific task by ID
 
@@ -551,36 +553,36 @@ Retrieves a specific task by its ID.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
- [
-  {
-    "id": 1,
-    "name": "Task 1",
-    "description": "Description of Task 1",
-    "assigned_to": 2,
-    "due_date": "2023-05-20",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z",
-    "TaskComments":
-         [
-        {
-           "id": 1,
-           "user_id": 1,
-           "task_id": 1,
-           "comment": "First comment :D"
-        },
-        {
-           "id": 2,
-           "user_id": 1,
-           "task_id": 1,
-           "comment": "Second comment :)))"
-         }
-     ]
-  }
-]
-```
+    ```json
+    [
+    {
+        "id": 1,
+        "name": "Task 1",
+        "description": "Description of Task 1",
+        "assigned_to": 2,
+        "due_date": "2023-05-20",
+        "completed": false,
+        "project_id": 1,
+        "created_at": "2023-05-18T10:30:00Z"
+        "updated_at": "2023-05-18T10:30:00Z",
+        "TaskComments":
+            [
+            {
+            "id": 1,
+            "user_id": 1,
+            "task_id": 1,
+            "comment": "First comment :D"
+            },
+            {
+            "id": 2,
+            "user_id": 1,
+            "task_id": 1,
+            "comment": "Second comment :)))"
+            }
+        ]
+    }
+    ]
+    ```
 
 * Error Response: Task not found
 
@@ -615,19 +617,19 @@ Retrieve tasks owned by the current User.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-    "id": 1,
-    "name": "Task 1",
-    "description": "Description of Task 1",
-    "assigned_to": 2,
-    "due_date": "2023-05-20",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
-}
-```
+    ```json
+    {
+        "id": 1,
+        "name": "Task 1",
+        "description": "Description of Task 1",
+        "assigned_to": 2,
+        "due_date": "2023-05-20",
+        "completed": false,
+        "project_id": 1,
+        "created_at": "2023-05-18T10:30:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ```
 
 ### Create a new task
 
@@ -984,12 +986,12 @@ Creates a new team.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "message": "Invalid request body",
-  "statusCode": 400
-}
-```
+    ```json
+    {
+    "message": "Invalid request body",
+    "statusCode": 400
+    }
+    ```
 
 ### Update a specific team by ID
 
@@ -1004,11 +1006,11 @@ Adds a new member to a team
   * URL: /api/teams/:teamId/members
   * Body:
 
-  ```json
-    {
-    "user_id": 1
-  }
-  ```
+    ```json
+        {
+        "user_id": 1
+    }
+    ```
 
 * Successful Response:
 
@@ -1016,11 +1018,11 @@ Adds a new member to a team
   * Headers:
     * Content-Type: application/json
   * Response Body:
-  ```json
-  {
-    "message": "Team member successfully added!"
-  }
-  ```
+    ```json
+    {
+        "message": "Team member successfully added!"
+    }
+    ```
 
   * Error Response: Team not found
 
@@ -1028,12 +1030,12 @@ Adds a new member to a team
     * Headers:
       * Content-Type: application/json
     * Response Body:
-```json
-{
-  "message": "Team not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Team not found",
+    "statusCode": 404
+    }
+    ```
 ### Delete Team
 
 Delete a specific team by its ID.
@@ -1057,12 +1059,12 @@ Delete a specific team by its ID.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "message": "Team not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Team not found",
+    "statusCode": 404
+    }
+    ```
 
 
 ###  Log In a User
@@ -1079,12 +1081,12 @@ Authenticate and log in a user.
   * Headers:
     * Content-Type: application/json
   * Body:
-```json
-{
-  "email": "john.smith@gmail.com",
-  "password": "secret password"
-}
-```
+    ```json
+    {
+    "email": "john.smith@gmail.com",
+    "password": "secret password"
+    }
+    ```
 
 * Successful Response
 
@@ -1092,14 +1094,14 @@ Authenticate and log in a user.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "id": 1,
-  "firstName": "John",
-  "lastName": "Smith",
-  "email": "john.smith@gmail.com"
-}
-```
+    ```json
+    {
+    "id": 1,
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith@gmail.com"
+    }
+    ```
 
 * Error Response: Invalid credentials
 
@@ -1153,14 +1155,14 @@ Retrieve the user's profile information.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "firstName": "John",
-  "lastName": "Smith",
-  "email": "john.smith@gmail.com"
-}
-```
+    ```json
+    {
+    "id": 1,
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith@gmail.com"
+    }
+    ```
 
 ## Project Endpoints
 ### Retrieve All Projects
@@ -1181,31 +1183,31 @@ Retrieve the user's profile information.
     * Content-Type: application/json
   * Response Body:
 
-```json
-[
-  {
-    "id": 1,
-    "owner_id": 1,
-    "team_id": 1,
-    "name": "Project A",
-    "description": "a cool project",
-    "due_date": "07/01/2023",
-    "created_at": "2023-05-17T12:00:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    [
+    {
+        "id": 1,
+        "owner_id": 1,
+        "team_id": 1,
+        "name": "Project A",
+        "description": "a cool project",
+        "due_date": "07/01/2023",
+        "created_at": "2023-05-17T12:00:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
 
-  },
-  {
-    "id": 2,
-    "owner_id": 2,
-    "team_id": 1,
-    "name": "Project B",
-    "description": "a bad project",
-    "due_date": "08/22/2023",
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
-  }
-]
-```
+    },
+    {
+        "id": 2,
+        "owner_id": 2,
+        "team_id": 1,
+        "name": "Project B",
+        "description": "a bad project",
+        "due_date": "08/22/2023",
+        "created_at": "2023-05-18T10:30:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ]
+    ```
 
 ### Retrieve Projects owned by the Current User
 
@@ -1226,19 +1228,19 @@ Retrieve projects owned by the current User.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    {
+    "id": 1,
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "Project A",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
 
-}
-```
+    }
+    ```
 
 ### Retrieve Project by ID
 
@@ -1259,30 +1261,30 @@ Retrieve a specific project by its ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
-}
-```
+    ```json
+    {
+    "id": 1,
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "Project A",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ```
 * Error Response: Project not found
 
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "message": "Project not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Project not found",
+    "statusCode": 404
+    }
+    ```
 
 ### Create New Project
 
@@ -1299,15 +1301,15 @@ Create a new project.
     * Content-Type: application/json
   * Body:
 
-```json
-{
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-}
-```
+    ```json
+    {
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "Project A",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    }
+    ```
 * Successful Response:
 
   * Status Code: 201
@@ -1315,19 +1317,19 @@ Create a new project.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "Project A",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    {
+    "id": 1,
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "Project A",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
 
-}
-```
+    }
+    ```
 * Error Response: Invalid request body
 
   * Status Code: 400
@@ -1335,12 +1337,12 @@ Create a new project.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "message": "Invalid request body",
-  "statusCode": 400
-}
-```
+    ```json
+    {
+    "message": "Invalid request body",
+    "statusCode": 400
+    }
+    ```
 ### Update Project
 
 Update a specific project by its ID.
@@ -1356,13 +1358,13 @@ Update a specific project by its ID.
       * Content-Type: application/json
   * Body:
 
-```json
-{
-  "name": "New Project Name",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-}
-```
+    ```json
+    {
+    "name": "New Project Name",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    }
+    ```
 * Successful Response:
 
   * Status Code: 200
@@ -1370,19 +1372,19 @@ Update a specific project by its ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "id": 1,
-  "owner_id": 1,
-  "team_id": 1,
-  "name": "New Project Name",
-  "description": "a cool project",
-  "due_date": "07/01/2023",
-  "created_at": "2023-05-17T12:00:00Z"
-  "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    {
+    "id": 1,
+    "owner_id": 1,
+    "team_id": 1,
+    "name": "New Project Name",
+    "description": "a cool project",
+    "due_date": "07/01/2023",
+    "created_at": "2023-05-17T12:00:00Z"
+    "updated_at": "2023-05-18T10:30:00Z"
 
-}
-```
+    }
+    ```
 * Error Response: Project not found
 
   * Status Code: 404
@@ -1390,12 +1392,12 @@ Update a specific project by its ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "message": "Project not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Project not found",
+    "statusCode": 404
+    }
+    ```
 
 ### Delete Project
 
@@ -1415,10 +1417,11 @@ Delete a specific project by its ID.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "message": "Successfully Deleted."
-```
+    ```json
+    {
+    "message": "Successfully Deleted."
+    }
+    ```
 
 * Error Response: Project not found
 
@@ -1426,12 +1429,12 @@ Delete a specific project by its ID.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-{
-  "message": "Project not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Project not found",
+    "statusCode": 404
+    }
+    ```
 
 ## Task Endpoints
 ### Retrieve all tasks
@@ -1452,33 +1455,33 @@ Retrieves all tasks.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
-[
-  {
-    "id": 1,
-    "name": "Task 1",
-    "description": "Description of Task 1",
-    "assigned_to": 2,
-    "due_date": "2023-05-20",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
+    ```json
+    [
+    {
+        "id": 1,
+        "name": "Task 1",
+        "description": "Description of Task 1",
+        "assigned_to": 2,
+        "due_date": "2023-05-20",
+        "completed": false,
+        "project_id": 1,
+        "created_at": "2023-05-18T10:30:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
 
-  },
-  {
-    "id": 2,
-    "name": "Task 2",
-    "description": "Description of Task 2",
-    "assigned_to": 3,
-    "due_date": "2023-05-22",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T11:45:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
-  }
-]
-```
+    },
+    {
+        "id": 2,
+        "name": "Task 2",
+        "description": "Description of Task 2",
+        "assigned_to": 3,
+        "due_date": "2023-05-22",
+        "completed": false,
+        "project_id": 1,
+        "created_at": "2023-05-18T11:45:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ]
+    ```
 
 ### Retrieve a specific task by ID
 
@@ -1498,36 +1501,36 @@ Retrieves a specific task by its ID.
   * Headers:
     * Content-Type: application/json
   * Response Body:
-```json
- [
-  {
-    "id": 1,
-    "name": "Task 1",
-    "description": "Description of Task 1",
-    "assigned_to": 2,
-    "due_date": "2023-05-20",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z",
-    "TaskComments":
-         [
-        {
-           "id": 1,
-           "user_id": 1,
-           "task_id": 1,
-           "comment": "First comment :D"
-        },
-        {
-           "id": 2,
-           "user_id": 1,
-           "task_id": 1,
-           "comment": "Second comment :)))"
-         }
-     ]
-  }
-]
-```
+    ```json
+    [
+    {
+        "id": 1,
+        "name": "Task 1",
+        "description": "Description of Task 1",
+        "assigned_to": 2,
+        "due_date": "2023-05-20",
+        "completed": false,
+        "project_id": 1,
+        "created_at": "2023-05-18T10:30:00Z"
+        "updated_at": "2023-05-18T10:30:00Z",
+        "TaskComments":
+            [
+            {
+            "id": 1,
+            "user_id": 1,
+            "task_id": 1,
+            "comment": "First comment :D"
+            },
+            {
+            "id": 2,
+            "user_id": 1,
+            "task_id": 1,
+            "comment": "Second comment :)))"
+            }
+        ]
+    }
+    ]
+    ```
 
 * Error Response: Task not found
 
@@ -1536,12 +1539,12 @@ Retrieves a specific task by its ID.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-  "message": "Task not found",
-  "statusCode": 404
-}
-```
+    ```json
+    {
+    "message": "Task not found",
+    "statusCode": 404
+    }
+    ```
 
 ### Retrieve Tasks owned by the Current User
 
@@ -1562,19 +1565,19 @@ Retrieve tasks owned by the current User.
     * Content-Type: application/json
   * Response Body:
 
-```json
-{
-    "id": 1,
-    "name": "Task 1",
-    "description": "Description of Task 1",
-    "assigned_to": 2,
-    "due_date": "2023-05-20",
-    "completed": false,
-    "project_id": 1,
-    "created_at": "2023-05-18T10:30:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
-}
-```
+    ```json
+    {
+        "id": 1,
+        "name": "Task 1",
+        "description": "Description of Task 1",
+        "assigned_to": 2,
+        "due_date": "2023-05-20",
+        "completed": false,
+        "project_id": 1,
+        "created_at": "2023-05-18T10:30:00Z"
+        "updated_at": "2023-05-18T10:30:00Z"
+    }
+    ```
 
 ### Create a new task
 
@@ -1588,16 +1591,16 @@ Creates a new task.
   * Method: POST
   * URL: /api/tasks
   * Body:
-  ```json
-  {
-    "name": "New Task",
-    "description": "Description of the New Task",
-    "assigned_to": 3,
-    "due_date": "2023-05-25",
-    "completed": false,
-    "project_id": 1
-  }
-  ```
+    ```json
+    {
+        "name": "New Task",
+        "description": "Description of the New Task",
+        "assigned_to": 3,
+        "due_date": "2023-05-25",
+        "completed": false,
+        "project_id": 1
+    }
+    ```
 
  * Successful Response:
 
