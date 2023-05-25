@@ -1,3 +1,30 @@
+## Style Guide
+Font:
+
+Font Family: Inter
+Font Weight:
+Regular: --font-regular
+Medium: --font-medium
+Bold: --font-bold
+Background Colors:
+
+Light Gray: --color-light-gray (#EEEBEA)
+Medium Gray: --color-medium-gray (#A2A0A2)
+Dark Gray: --color-dark-gray (#747373)
+Charcoal: --color-charcoal (#424244)
+Black: --color-black (#1E1F21)
+Font Colors:
+
+White: --color-white (#FFFFFF)
+Light Gray: --color-light-gray (#D6D6D6)
+Medium Gray: --color-medium-gray (#A2A0A2)
+Black: --color-black (#000000)
+Heading Sizes:
+
+Heading 1 (h1): 20px: --heading-1-size
+Heading 4 (h4): 20px: --heading-4-size
+Heading 5 (h5): 16px: --heading-5-size
+
 ## Landing Page
 
 <img width="926" alt="Screenshot 2023-05-22 at 5 08 11 PM" src="https://github.com/MaxParks/AsanaClone/assets/103895652/ac5104dd-27de-40f8-96c3-2fe4367b958d">
