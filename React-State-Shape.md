@@ -1,5 +1,13 @@
 # Slices of State
 
+## Landing Page, non logged in user
+* state: {
+> * session: {}
+> * tasks: {}
+> * projects: {}
+> * teams: {}
+* }
+
 ## User Slice:
 
 * users: An object representing the users in the system. The user ID is used as the key, and each user object includes properties such as id, firstName, lastName, password, email, and created_at.
