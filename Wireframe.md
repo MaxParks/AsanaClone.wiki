@@ -1,7 +1,8 @@
 ## Style Guide
 Font:
 * Font Family: Inter
-* Font Weight:
+
+Font Weight:
 * Regular: --font-regular
 * Medium: --font-medium
 * Bold: --font-bold
