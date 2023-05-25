@@ -41,9 +41,8 @@ Acceptance Criteria:
 * After logging out, I should be redirected to the landing page
 
 
-# Project Management:
-
-## CREATE PROJECT:
+# Project:
+## Create:
 As a user, I want to create a new project so that I can organize my tasks and collaborate with team members.
 
 Acceptance Criteria: 
@@ -61,7 +60,7 @@ Acceptance Criteria:
 * After creation, should redirect to the project overview 
 * The project should now be visible in the project list
 
-## READ PROJECT:
+## Read:
 As a user, I want to be able to view all my projects and their associated tasks.
 
 Acceptance Criteria: 
@@ -71,7 +70,7 @@ Acceptance Criteria:
 * The main content section should have a div at the top with the project description on the left and the due date on the right
 * The tasks list component should be rendered below this with the relevant project’s tasks
 
-## UPDATE PROJECT:
+## Update:
 As a owner of a project, I want the ability to update project details, such as the project name, description, and due date.
 
 Acceptance Criteria: 
@@ -82,7 +81,7 @@ Acceptance Criteria:
 * Name and description should be required
 * When changes are saved, the updated details should be reflected in the project overview
 
-## DELETE PROJECT:
+## Delete:
 As a owner of a project, I want to be able to delete a project that is no longer needed.
 
 Acceptance Criteria:
@@ -93,9 +92,8 @@ Acceptance Criteria:
 * Confirming the deletion should permanently remove the project and its associated tasks
 * Deleting should redirect to the current user’s home page
 
-#Task Management:
-
-## CREATE TASK:
+#Task:
+## Create:
 As a team member in a project, I want to create a new task within a project.
 
 Acceptance Criteria:
@@ -113,7 +111,7 @@ Acceptance Criteria:
 * After creation, the task should be visible in the 'My Tasks' home page overview of the person it was assigned to if the due date is today
 * After creation, the task should be visible in the 'My Tasks' overview of the person it was assigned to
 
-## READ TASK:
+## Read:
 As a user, I want to view all my tasks, including their name, associated project, and due date.
 
 Acceptance Criteria:
@@ -124,7 +122,7 @@ Acceptance Criteria:
 * If you are the owner of a task, you should have three dots on the far right to edit or delete the task
 * If you are not the owner of a task, you should not see the three dots to edit or delete
 
-## UPDATE TASK:
+## Update:
 As the owner of a task, I want the ability to update task details, such as the task name, assignee, description, and the due date.
 
 Acceptance Criteria:
@@ -136,7 +134,7 @@ Acceptance Criteria:
 * If the user tries to save without a name, a red error message will appear
 * Once the user clicks the save button, the modal will close, and the newly updated information will be shown.
 
-## DELETE TASK:
+## Delete:
 
 As the owner of a task, I want to be able to delete a task that is no longer relevant or needed.
 
@@ -146,10 +144,9 @@ Acceptance Criteria:
 * If the user clicks "Delete Task", a modal will appear asking the user if they are sure they want to delete the task, along with "Delete" and "Cancel" buttons.
 * If the user clicks the "Delete" button, the task will be deleted, and the user will be redirected to the tasks or project page.
 
-# Team Management:
+# Team:
 
-## CREATE TEAM:
-
+## Create:
 As a user, I want to create a new team to collaborate with specific members.
 
 Acceptance Criteria:
@@ -161,8 +158,7 @@ Acceptance Criteria:
 * Once the "Create Team" button is clicked, the user is redirected to the new team page.
 * If the "Cancel" button is clicked, the modal gets closed and no team is created.
 
-## READ TEAM:
-
+## Read:
 As a user on a team, I want to be able to view a team and its members.
 
 Acceptance Criteria:
@@ -174,8 +170,7 @@ Acceptance Criteria:
 * If I am the owner of the team, I should see icons to add team members
 * If I am the owner, I should see a dropdown menu to delete the team
 
-## UPDATE TEAM:
-
+## Update:
 As the owner of a team, I want the ability to update the associated members of a team or delete a team.
 
 Acceptance Criteria:
@@ -186,8 +181,7 @@ Acceptance Criteria:
 * Clicking anywhere outside of the modal will close the modal and refresh the inputs
 * Once the "Save" button is clicked on the modal, the modal is closed, and the user is back on the team page.
 
-## DELETE TEAM:
-
+## Delete:
 As the owner of a team, I want to be able to delete a team that is no longer needed.
 
 Acceptance Criteria:
@@ -200,10 +194,8 @@ Acceptance Criteria:
 * Deleting a team should not delete the associated projects, but reassign all tasks to the owner of the project
 * Project will no longer be associated with a team and be on the user's side bars still
 
-##Task Comments:
-
-## CREATE AND READ COMMENT:
-
+#Task Comments:
+## Create & Read:
 As a user, I want to create a comment on a task to provide feedback or collaborate with team members.
 
 Acceptance Criteria:
@@ -213,7 +205,7 @@ Acceptance Criteria:
 * The new comment should appear at the top of the comments list
 * The comments section should be a max height and scrollable
 
-## DELETE COMMENT:
+## Delete:
 As a user, I want to be able to delete my comments on tasks.
 
 Acceptance Criteria:
@@ -224,9 +216,8 @@ Acceptance Criteria:
 
 # User-Friendly Interface:
 
-## INTUITIVE NAVIGATION:
-
-As a user, I want the Asana clone to provide an intuitive and user-friendly interface, making it easy for me to navigate and manage my projects and tasks.
+## Intuitive Navigation:
+As a user, I want ZenFlow to provide an intuitive and user-friendly interface, making it easy for me to navigate and manage my projects and tasks.
 
 Acceptance Criteria:
 
@@ -234,9 +225,8 @@ Acceptance Criteria:
 * The layout and design should be visually appealing and consistent.
 * Common actions and functionalities should be easily discoverable.
 
-## EASY PROJECT AND TASK MANAGEMENT:
-
-As a user, I want the Asana clone to provide a user-friendly interface that allows me to easily create, update, and delete projects and tasks.
+## Easy project and task management:
+As a user, I want ZenFlow to provide a user-friendly interface that allows me to easily create, update, and delete projects and tasks.
 
 Acceptance Criteria:
 
