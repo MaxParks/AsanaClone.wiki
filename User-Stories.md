@@ -192,7 +192,7 @@ Acceptance Criteria:
 * Deleting a team should not delete the associated projects, but reassign all tasks to the owner of the project
 * Project will no longer be associated with a team and be on the user's side bars still
 
-#Task Comments:
+# Task Comments:
 ## Create & Read:
 As a user, I want to create a comment on a task to provide feedback or collaborate with team members.
 
