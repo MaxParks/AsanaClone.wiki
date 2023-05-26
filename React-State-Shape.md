@@ -7,6 +7,7 @@
 > * projects: {}
 > * teams: {}
 > * comments: {}
+> * user_team: {}
 * }
 
 ## After Logging In and on homepage
@@ -72,6 +73,7 @@
     }
   },
 *  comments: {}
+* user_team: {}
 * }
 
 
@@ -118,6 +120,8 @@
       completed: boolean,
       project_id: int
     }
+* comments: {}
+* user_team: {}
  * },
 
 ## Clicking on a team
@@ -154,6 +158,8 @@
       name: string,
       owner_id: int,
       members: [{id: int, name: string}, {id: int, name: string}]}
+* comments: {}
+* user_team: {}
 *   },
 
 ## Clicking add comment
@@ -199,6 +205,7 @@
       comment: string,
       created_at: string
     },
+* user_team: {}
 * }
 
 ## User Slice:
