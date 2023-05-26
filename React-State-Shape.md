@@ -157,7 +157,49 @@
 *   },
 
 ## Clicking add comment
-
+* state: {
+*   session: {
+    user: {
+      userId: int,
+      firstName: string,
+      lastName: string,
+      email: string
+    }
+  },
+*   project: {
+    projectId: {
+      id: int,
+      owner_id: int,
+      team_id: int,
+      name: string,
+      due_date: string,
+      description: string
+    },
+* task: {
+    taskId: {
+      id: int,
+      name: string,
+      assigned_to: int,
+      due_date: string,
+      completed: boolean,
+      project_id: int
+    }
+* task_comments: {
+    commentId: {
+      id: int,
+      user_id: int,
+      task_id: int,
+      comment: string,
+      created_at: string
+    },
+    commentId: {
+      id: int,
+      user_id: int,
+      task_id: int,
+      comment: string,
+      created_at: string
+    },
+* }
 
 ## User Slice:
 
