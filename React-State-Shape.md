@@ -184,7 +184,7 @@
       completed: boolean,
       project_id: int
     }
-* task_comments: {
+* comments: {
     commentId: {
       id: int,
       user_id: int,
@@ -221,9 +221,9 @@
 
 * user_team: An object representing the relationship between users and teams. It maps user IDs to team IDs. Each entry includes properties such as user_id and team_id.
 
-## Task Comment Slice:
+## Comment Slice:
 
-* task_comments: An object representing the comments related to tasks. The comment ID is used as the key, and each comment object includes properties such as id, user_id, task_id, comment, and created_at.
+* comments: An object representing the comments related to tasks. The comment ID is used as the key, and each comment object includes properties such as id, user_id, task_id, comment, and created_at.
 
 ## State Example:
 
@@ -278,7 +278,7 @@ state: {
       team_id: teamId,
     },
   },
-  task_comments: {
+  comments: {
     [commentId]: {
       id: commentId,
       user_id: userId,
