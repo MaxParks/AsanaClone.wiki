@@ -14,10 +14,10 @@
 * state: {
 > * session: {
 > > * user: {
-> > > userId: int,
-> > > firstName: string,
-> > > lastName: string,
-> > > email: string
+> > > * userId: int,
+> > > * firstName: string,
+> > > * lastName: string,
+> > > * email: string
 > > * }
 > *  },
 > * projects: {
