@@ -7,7 +7,6 @@
 > * projects: {}
 > * teams: {}
 > * comments: {}
-> * user_team: {}
 * }
 
 ## After Logging In and on homepage
@@ -72,9 +71,8 @@
       project_id: int
     }
   },
-*  comments: {},
-*  user_team: {}
-}
+*  comments: {}
+* }
 
 
 ## Clicking on a project
@@ -120,7 +118,46 @@
       completed: boolean,
       project_id: int
     }
+ * },
+
+## Clicking on a team
+* state: {
+*   session: {
+    user: {
+      userId: int,
+      firstName: string,
+      lastName: string,
+      email: string
+    }
   },
+*   projects: {
+    projectId: {
+      id: int,
+      owner_id: int,
+      team_id: int,
+      name: string,
+      due_date: string,
+      description: string
+    },
+    projectId: {
+      id: int,
+      owner_id: int,
+      team_id: int,
+      name: string,
+      due_date: string,
+      description: string
+    }
+  },
+* team: {
+    teamId: {
+      id: int,
+      name: string,
+      owner_id: int,
+      members: [{id: int, name: string}, {id: int, name: string}]}
+*   },
+
+## Clicking add comment
+
 
 ## User Slice:
 
