@@ -26,8 +26,8 @@
 > > * taskId: {id: int, name: string, description: string, assigned_to: int, due_date: string, completed: boolean, project_id: int}
 > * },
 > * comments: {}
-> > * user_team: {}
-> * }
+> * user_team: {}
+* }
 
 
 ## Clicking on a project
