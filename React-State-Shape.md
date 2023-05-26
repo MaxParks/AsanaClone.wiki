@@ -13,12 +13,12 @@
 ## After Logging In and on homepage
 * state: {
 > * session: {
-> > user: {
-> > userId: int,
-      firstName: string,
-      lastName: string,
-      email: string
-    }
+> > * user: {
+> > > * userId: int,
+> > > * firstName: string,
+> > > * lastName: string,
+> > > * email: string
+> > * }
   },
 *   projects: {
     projectId: {
