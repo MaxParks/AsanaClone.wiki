@@ -187,9 +187,9 @@ Authenticate and log in a user.
     }
     ```
 
-### Retrieve User Profile
+### Retrieve User Dashboard
 
-Retrieve the user's profile information.
+Retrieve the user's relevant tasks and projects to display on dashboard.
 
 * Require Authentication: Yes
 * Require Authorization: Yes
@@ -209,57 +209,41 @@ Retrieve the user's profile information.
 
     ```json
     {
-    "id": 1,
-    "firstName": "John",
-    "lastName": "Smith",
-    "email": "john.smith@gmail.com"
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john.smith@gmail.com",
+      "user_teams": {
+         "1": {
+          "user_id": 2,
+          "team_id": 3
+        }
+     },
+       "assigned_tasks": { 
+         "2": {
+            'name': "Task 1",
+            'description': "This is task 1",
+            'due_date': "5/31/2023",
+            'completed': "False",
+            'owner': {
+               'firstName': "Joe",
+            },
+            'assignee': "John",
+            'project': {
+              "name": "Project 1"
+            },
+            'comments': { 
+            "1": {
+              'comment': "Good work!",
+              'created_at': "5/20/2023",
+              'user': {
+                 "firstName": "Sydney"
+             },
+           } 
+         }
+       }
     }
-    ```
-
-## Project Endpoints
-### Retrieve All Projects
-
-* Require Authentication: Yes
-* Require Authorization: Yes
-
-* Request
-
-  * Method: GET
-  * URL: /api/projects
-
-
-* Successful Response:
-
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-
-    ```json
-    [
-    {
-        "id": 1,
-        "owner_id": 1,
-        "team_id": 1,
-        "name": "Project A",
-        "description": "a cool project",
-        "due_date": "07/01/2023",
-        "created_at": "2023-05-17T12:00:00Z"
-        "updated_at": "2023-05-18T10:30:00Z"
-
-    },
-    {
-        "id": 2,
-        "owner_id": 2,
-        "team_id": 1,
-        "name": "Project B",
-        "description": "a bad project",
-        "due_date": "08/22/2023",
-        "created_at": "2023-05-18T10:30:00Z"
-        "updated_at": "2023-05-18T10:30:00Z"
-    }
-    ]
-    ```
+   ```
 
 ### Retrieve Projects owned by the Current User
 
