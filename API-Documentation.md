@@ -221,22 +221,22 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
      },
        "assigned_tasks": { 
          "2": {
-            'name': "Task 1",
-            'description': "This is task 1",
-            'due_date': "5/31/2023",
-            'completed': "False",
-            'owner': {
-               'firstName': "Joe",
+            "name": "Task 1",
+            "description": "This is task 1",
+            "due_date": "5/31/2023",
+            "completed": "False",
+            "owner": {
+               "firstName": "Joe",
             },
-            'assignee': "John",
-            'project': {
+            "assignee": "John",
+            "project": {
               "name": "Project 1"
             },
-            'comments': { 
+            "comments": { 
             "1": {
-              'comment': "Good work!",
-              'created_at': "5/20/2023",
-              'user': {
+              "comment": "Good work!",
+              "created_at": "5/20/2023",
+              "user": {
                  "firstName": "Sydney"
              },
            } 
