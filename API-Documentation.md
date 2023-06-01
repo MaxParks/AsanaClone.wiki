@@ -243,7 +243,7 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
          }
        }
     }
-   ```
+    ```
 
 ### Retrieve Projects owned by the Current User
 
