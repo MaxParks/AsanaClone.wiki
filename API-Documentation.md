@@ -441,52 +441,6 @@ Delete a specific project by its ID.
     ```
 
 ## Task Endpoints
-### Retrieve all tasks
-
-Retrieves all tasks.
-
-* Require Authentication: Yes
-* Require Authorization: Yes
-
-* Request
-
-  * Method: GET
-  * URL: /api/tasks
-
-* Successful Response:
-
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-    ```json
-    [
-    {
-        "id": 1,
-        "name": "Task 1",
-        "description": "Description of Task 1",
-        "assigned_to": 2,
-        "due_date": "2023-05-20",
-        "completed": false,
-        "project_id": 1,
-        "created_at": "2023-05-18T10:30:00Z"
-        "updated_at": "2023-05-18T10:30:00Z"
-
-    },
-    {
-        "id": 2,
-        "name": "Task 2",
-        "description": "Description of Task 2",
-        "assigned_to": 3,
-        "due_date": "2023-05-22",
-        "completed": false,
-        "project_id": 1,
-        "created_at": "2023-05-18T11:45:00Z"
-        "updated_at": "2023-05-18T10:30:00Z"
-    }
-    ]
-    ```
-
 ### Retrieve a specific task by ID
 
 Retrieves a specific task by its ID.
@@ -550,9 +504,9 @@ Retrieves a specific task by its ID.
 }
 ```
 
-### Retrieve Tasks owned by the Current User
+### Retrieve Tasks assigned to the Current User
 
-Retrieve tasks owned by the current User.
+Retrieve tasks assigned to the current User.
 
 * Require Authentication: Yes
 * Require Authorization: Yes
@@ -823,47 +777,6 @@ Delete a comment from a specific task.
    ```
 
 ## Team Endpoints
-
-### Retrieve all teams
-
-Retrieves all teams.
-
-* Require Authentication: Yes
-* Require Authorization: Yes
-
-* Request
-
-  * Method: GET
-  * URL: /api/teams
-
-* Successful Response:
-
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-
-  ```json
-     [
-       {
-         "id": 1,
-         "name": "Team A",
-         "owner_id": 1,
-         "description": "A cool team",
-         "created_at": "2023-05-17T12:00:00Z"
-         "updated_at": "2023-05-18T10:30:00Z"
-       },
-       {
-         "id": 2,
-         "name": "Team B",
-         "owner_id": 1,
-         "description": "Another cool team",
-         "created_at": "2023-05-18T10:30:00Z"
-         "updated_at": "2023-05-18T10:30:00Z"
-       }
-     ]
-   ```
-
 ### Retrieve a specific team by ID
 
 Retrieves a specific team by it's ID.
