@@ -584,15 +584,16 @@ Retrieve tasks owned by the current User.
           "name": "Project 1"
         },
         "comments": { 
-        "1": {
-          "comment": "Good work!",
-          "created_at": "5/20/2023",
-          "user": {
+         "1": {
+           "comment": "Good work!",
+           "created_at": "5/20/2023",
+           "user": {
              "firstName": "Sydney"
-         },
-       } 
-     }
-     ```
+          },
+        } 
+      }
+    }
+    ```
 
 ### Create a new task
 
