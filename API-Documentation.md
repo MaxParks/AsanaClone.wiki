@@ -245,7 +245,7 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
     }
     ```
 
-### Retrieve Projects owned by the Current User
+### Retrieve Tasks owned by the Current User
 
 Retrieve projects owned by the current User.
 
