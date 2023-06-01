@@ -245,7 +245,7 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
     }
     ```
 
-
+# Project Endpoints
 ### Retrieve Project by ID
 
 Retrieve a specific project by its ID.
