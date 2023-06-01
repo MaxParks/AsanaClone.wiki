@@ -245,38 +245,6 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
     }
     ```
 
-### Retrieve Tasks owned by the Current User
-
-Retrieve projects owned by the current User.
-
-* Require Authentication: Yes
-* Require Authorization: Yes
-
-* Request
-
-  * Method: GET
-  * URL: /api/projects/current
-
-* Successful Response:
-
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Response Body:
-
-    ```json
-    {
-    "id": 1,
-    "owner_id": 1,
-    "team_id": 1,
-    "name": "Project A",
-    "description": "a cool project",
-    "due_date": "07/01/2023",
-    "created_at": "2023-05-17T12:00:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
-
-    }
-    ```
 
 ### Retrieve Project by ID
 
@@ -602,18 +570,29 @@ Retrieve tasks owned by the current User.
   * Response Body:
 
     ```json
-    {
-        "id": 1,
+    "Tasks": {
+      "1": {
         "name": "Task 1",
-        "description": "Description of Task 1",
-        "assigned_to": 2,
-        "due_date": "2023-05-20",
-        "completed": false,
-        "project_id": 1,
-        "created_at": "2023-05-18T10:30:00Z"
-        "updated_at": "2023-05-18T10:30:00Z"
-    }
-    ```
+        "description": "This is task 1",
+        "due_date": "5/31/2023",
+        "completed": "False",
+        "owner": {
+           "firstName": "Joe",
+        },
+        "assignee": "John",
+        "project": {
+          "name": "Project 1"
+        },
+        "comments": { 
+        "1": {
+          "comment": "Good work!",
+          "created_at": "5/20/2023",
+          "user": {
+             "firstName": "Sydney"
+         },
+       } 
+     }
+     ```
 
 ### Create a new task
 
