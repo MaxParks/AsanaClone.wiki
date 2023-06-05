@@ -291,26 +291,26 @@ Retrieve a specific project by its ID.
 
     ```json
     {
-  "created_at": "05/31/2023",
-  "description": "This is a project from demo",
-  "due_date": "Sun, 31 Dec 2023 00:00:00 GMT",
-  "id": 1,
-  "name": "Demo Project",
-  "owner_id": 1,
-  "tasks": [
-    {
-      "assigned_to": 2,
-      "completed": false,
-      "description": "This is task 1",
-      "due_date": "2023-05-31",
-      "id": 1,
-      "name": "Task 1"
-    }
-  ],
-  "team_id": 1,
-  "updated_at": "05/31/2023"
-}
- ```
+    "created_at": "05/31/2023",
+    "description": "This is a project from demo",
+    "due_date": "Sun, 31 Dec 2023 00:00:00 GMT",
+    "id": 1,
+    "name": "Demo Project",
+    "owner_id": 1,
+    "tasks": [
+      {
+        "assigned_to": 2,
+        "completed": false,
+        "description": "This is task 1",
+        "due_date": "2023-05-31",
+        "id": 1,
+        "name": "Task 1"
+      }
+    ],
+    "team_id": 1,
+    "updated_at": "05/31/2023"
+  }
+  ```
 
 * Error Response: Project not found
 
