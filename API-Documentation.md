@@ -116,8 +116,6 @@ Creates a new user, logs them in as the current user, and returns the current us
 
     ```json
     {
-    "message": "Validation error",
-    "statusCode": 400,
     "errors": {
         "firstName": "First Name is required",
         "lastName": "Last Name is required",
@@ -203,12 +201,10 @@ Authenticate and log in a user.
 
     ```json
     {
-      "message": "Validation error",
-      "statusCode": 400,
-      "errors": {
-        "credential": "Email is required",
-        "password": "Password is required"
-      }
+    "errors": [
+        "email : Email is required.",
+        "password : Password is required."
+    ]
     }
     ```
 
@@ -233,41 +229,44 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
   * Response Body:
 
     ```json
-    {
-      "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
-      "email": "john.smith@gmail.com",
-      "user_teams": {
-         "1": {
-          "user_id": 2,
-          "team_id": 3
-        }
-     },
-       "assigned_tasks": { 
-         "2": {
-            "name": "Task 1",
-            "description": "This is task 1",
-            "due_date": "5/31/2023",
-            "completed": "False",
-            "owner": {
-               "firstName": "Joe",
-            },
-            "assignee": "John",
-            "project": {
-              "name": "Project 1"
-            },
-            "comments": { 
-            "1": {
-              "comment": "Good work!",
-              "created_at": "5/20/2023",
-              "user": {
-                 "firstName": "Sydney"
-             },
-           } 
-         }
-       }
-    }
+> > {
+> >     "assigned_tasks": {
+> >         "1": {
+> >             "assigned_to": 2,
+> >             "comments": [
+> >                 1,
+> >                 2
+> >             ],
+> >             "completed": false,
+> >             "created_at": "05/31/2023",
+> >             "description": "This is task 1",
+> >             "due_date": "05/31/2023",
+> >             "id": 1,
+> >             "name": "Task 1",
+> >             "owner_id": 1,
+> >             "project_id": 1,
+> >             "updated_at": "05/31/2023"
+> >         }
+> >     },
+> >     "email": "marnie@aa.io",
+> >     "firstName": "Marnie",
+> >     "id": 2,
+> >     "lastName": "Johnson",
+> >     "projects": {
+> >         "1": {
+> >             "created_at": "05/31/2023",
+> >             "description": "This is a project from Marnie",
+> >             "due_date": "Fri, 15 Dec 2023 00:00:00 GMT",
+> >             "id": 2,
+> >             "name": "Not Project 2",
+> >             "owner_id": 2,
+> >             "tasks": [],
+> >             "team_id": 1,
+> >             "updated_at": "06/03/2023"
+> >         }
+> >     },
+> >     "teams": {}
+> > }
     ```
 
 # Project Endpoints
