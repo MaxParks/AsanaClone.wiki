@@ -54,7 +54,7 @@ Creates a new user, logs them in as the current user, and returns the current us
 * Request
 
   * Method: POST
-  * URL: /api/users
+  * URL: /api/auth/signup
   * Headers:
      * Content-Type: application/json
   * Body:
