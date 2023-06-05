@@ -229,44 +229,44 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
   * Response Body:
 
     ```json
-> > {
-> >     "assigned_tasks": {
-> >         "1": {
-> >             "assigned_to": 2,
-> >             "comments": [
-> >                 1,
-> >                 2
-> >             ],
-> >             "completed": false,
-> >             "created_at": "05/31/2023",
-> >             "description": "This is task 1",
-> >             "due_date": "05/31/2023",
-> >             "id": 1,
-> >             "name": "Task 1",
-> >             "owner_id": 1,
-> >             "project_id": 1,
-> >             "updated_at": "05/31/2023"
-> >         }
-> >     },
-> >     "email": "marnie@aa.io",
-> >     "firstName": "Marnie",
-> >     "id": 2,
-> >     "lastName": "Johnson",
-> >     "projects": {
-> >         "1": {
-> >             "created_at": "05/31/2023",
-> >             "description": "This is a project from Marnie",
-> >             "due_date": "Fri, 15 Dec 2023 00:00:00 GMT",
-> >             "id": 2,
-> >             "name": "Not Project 2",
-> >             "owner_id": 2,
-> >             "tasks": [],
-> >             "team_id": 1,
-> >             "updated_at": "06/03/2023"
-> >         }
-> >     },
-> >     "teams": {}
-> > }
+    {
+        "assigned_tasks": {
+            "1": {
+                "assigned_to": 2,
+                "comments": [
+                    1,
+                    2
+                ],
+                "completed": false,
+                "created_at": "05/31/2023",
+                "description": "This is task 1",
+                "due_date": "05/31/2023",
+                "id": 1,
+                "name": "Task 1",
+                "owner_id": 1,
+                "project_id": 1,
+                "updated_at": "05/31/2023"
+            }
+        },
+        "email": "marnie@aa.io",
+        "firstName": "Marnie",
+        "id": 2,
+        "lastName": "Johnson",
+        "projects": {
+            "1": {
+                "created_at": "05/31/2023",
+                "description": "This is a project from Marnie",
+                "due_date": "Fri, 15 Dec 2023 00:00:00 GMT",
+                "id": 2,
+                "name": "Not Project 2",
+                "owner_id": 2,
+                "tasks": [],
+                "team_id": 1,
+                "updated_at": "06/03/2023"
+            }
+        },
+        "teams": {}
+    }
     ```
 
 # Project Endpoints
