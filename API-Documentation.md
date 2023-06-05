@@ -154,12 +154,29 @@ Authenticate and log in a user.
     * Content-Type: application/json
   * Response Body:
     ```json
-    {
-    "id": 1,
-    "firstName": "John",
-    "lastName": "Smith",
-    "email": "john.smith@gmail.com"
-    }
+{
+    "assigned_tasks": [
+        1
+    ],
+    "comments": [
+        2
+    ],
+    "created_at": "05/31/2023",
+    "email": "marnie@aa.io",
+    "firstName": "Marnie",
+    "id": 2,
+    "lastName": "Johnson",
+    "owned_projects": [
+        2
+    ],
+    "owned_tasks": [
+        2
+    ],
+    "owned_teams": [
+        2
+    ],
+    "user_teams": []
+}
     ```
 
 * Error Response: Invalid credentials
