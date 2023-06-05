@@ -154,7 +154,7 @@ Authenticate and log in a user.
     * Content-Type: application/json
   * Response Body:
     ```json
-{
+    {
     "assigned_tasks": [
         1
     ],
@@ -176,7 +176,7 @@ Authenticate and log in a user.
         2
     ],
     "user_teams": []
-}
+    }
     ```
 
 * Error Response: Invalid credentials
