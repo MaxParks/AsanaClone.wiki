@@ -79,7 +79,14 @@ Creates a new user, logs them in as the current user, and returns the current us
   "id": 1,
   "firstName": "John",
   "lastName": "Smith",
-  "email": "john.smith@gmail.com"
+  "email": "john.smith@gmail.com",
+  "owned_projects": [],
+  "owned_tasks": [],
+  "owned_teams": [],
+  "user_teams": [],
+  "assigned_tasks": [],
+  "comments": [],
+  "created_at": "06/05/2023",
 }
 ```
 
@@ -112,9 +119,9 @@ Creates a new user, logs them in as the current user, and returns the current us
     "message": "Validation error",
     "statusCode": 400,
     "errors": {
-        "email": "Invalid email",
         "firstName": "First Name is required",
-        "lastName": "Last Name is required"
+        "lastName": "Last Name is required",
+        "email": "Invalid email address"
     }
     }
     ```
