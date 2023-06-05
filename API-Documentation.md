@@ -188,8 +188,9 @@ Authenticate and log in a user.
 
     ```json
     {
-      "message": "Invalid credentials",
-      "statusCode": 401
+    "errors": [
+        "password : Invalid credentials."
+    ]
     }
     ```
 
