@@ -381,8 +381,9 @@ Create a new project.
     "name": "Project A",
     "description": "a cool project",
     "due_date": "07/01/2023",
-    "created_at": "2023-05-17T12:00:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
+    "tasks": [],
+    "created_at": "06/06/2023"
+    "updated_at": "06/06/2023"
 
     }
     ```
