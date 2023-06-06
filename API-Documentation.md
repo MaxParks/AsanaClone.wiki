@@ -421,29 +421,32 @@ Update a specific project by its ID.
 
     ```json
     {
-    "name": "New Project Name",
-    "description": "a cool project",
-    "due_date": "07/01/2023",
+       "team_id": "1"
+       "name": "New Project Name",
+       "description": "a cool project",
+       "due_date": "07/01/2023",
     }
     ```
 * Successful Response:
 
-  * Status Code: 200
+  * Status Code: 201
   * Headers:
     * Content-Type: application/json
   * Response Body:
 
     ```json
     {
-    "id": 1,
-    "owner_id": 1,
-    "team_id": 1,
-    "name": "New Project Name",
-    "description": "a cool project",
-    "due_date": "07/01/2023",
-    "created_at": "2023-05-17T12:00:00Z"
-    "updated_at": "2023-05-18T10:30:00Z"
-
+       "id": 1,
+       "owner_id": 1,
+       "team_id": 1,
+       "name": "New Project Name",
+       "description": "a cool project",
+       "due_date": "07/01/2023",
+       "tasks": [
+          2
+       ]
+       "created_at": "06/06/2023"
+       "updated_at": "06/09/2023"
     }
     ```
 * Error Response: Project not found
