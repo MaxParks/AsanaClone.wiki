@@ -644,6 +644,7 @@ Creates a new task.
     "name": "New Task",
     "description": "Description of the New Task",
     "assigned_to": 3,
+    "comments": [],
     "due_date": "2023-05-25",
     "completed": false,
     "project_id": 1,
@@ -660,8 +661,13 @@ Creates a new task.
     * Response Body:
     ```json
     {
-      "message": "Invalid request body",
-      "statusCode": 400
+    "errors": [
+        "name : Name is required.",
+        "description : Description is required.",
+        "assigned_to : Assignee is required.",
+        "due_date : Invalid due_date format. It should be in MM/DD/YYYY format",
+        "project_id : Project is required."
+    ]
     }
     ```
 
