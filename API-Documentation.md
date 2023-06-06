@@ -387,7 +387,7 @@ Create a new project.
 
     }
     ```
-* Error Response: Invalid request body
+* Error Response: Invalid date
 
   * Status Code: 400
   * Headers:
@@ -396,8 +396,12 @@ Create a new project.
 
     ```json
     {
-    "message": "Invalid request body",
-    "statusCode": 400
+    "errors": [
+         "team_id: Team is required.",
+         "name: Name is required.",
+         "due_date: Invalid due_date format. It should be in MM/DD/YYYY format",
+         "description: Description is required."
+    ]
     }
     ```
 ### Update Project
