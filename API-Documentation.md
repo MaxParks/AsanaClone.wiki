@@ -308,8 +308,25 @@ Retrieve a specific project by its ID.
       }
     ],
     "team_id": 1,
+    "team_members": {
+        "1": {
+            "email": "demo@aa.io",
+            "firstName": "Demo",
+            "lastName": "User"
+        },
+        "2": {
+            "email": "marnie@aa.io",
+            "firstName": "Marnie",
+            "lastName": "User"
+        },
+        "3": {
+            "email": "alice@aa.io",
+            "firstName": "Alice",
+            "lastName": "User"
+        }
+    }
     "updated_at": "05/31/2023"
-  }
+   }
   ```
 
 * Error Response: Project not found
