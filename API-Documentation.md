@@ -531,7 +531,7 @@ Retrieves a specific task by its ID.
         "project_id": 1,
         "created_at": "2023-05-18T10:30:00Z"
         "updated_at": "2023-05-18T10:30:00Z",
-        "TaskComments":
+        "comments":
             [
             {
             "id": 1,
