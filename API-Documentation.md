@@ -326,8 +326,8 @@ Retrieve a specific project by its ID.
         }
     }
     "updated_at": "05/31/2023"
-   }
-  ```
+    }
+    ```
 
 * Error Response: Project not found
 
