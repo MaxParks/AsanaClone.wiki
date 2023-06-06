@@ -266,8 +266,8 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
             }
         },
         "teams": {}
-    }
-    ```
+     }
+     ```
 
 # Project Endpoints
 ### Retrieve Project by ID
