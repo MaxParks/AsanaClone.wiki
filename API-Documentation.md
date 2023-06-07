@@ -218,7 +218,7 @@ Retrieve the user's relevant tasks and projects to display on dashboard.
 * Request
 
   * Method: GET
-  * URL: /api/user/dashboard
+  * URL: /api/dashboard
 
 
 * Successful Response
