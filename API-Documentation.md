@@ -793,7 +793,6 @@ Creates a new comment on a specific task.
      "task_id": 1,
      "comment": "This is a new comment"
      "created_at": "2023-05-18T10:30:00Z"
-     "updated_at": "2023-05-18T10:30:00Z"
     }
     ```
 
@@ -820,7 +819,7 @@ Delete a comment from a specific task.
 * Request
 
   * Method: DELETE
-  * URL: /api/tasks/:id/:commentId
+  * URL: /api/tasks/:id/commment/:commentId
 
 
 * Successful Response:
