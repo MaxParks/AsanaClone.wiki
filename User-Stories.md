@@ -12,7 +12,7 @@ Acceptance Criteria:
 * There should be a red error message under the input if email does not pass validation
 * Clicking 'Sign Up' should direct user to the second half of the form
 * The page should ask for the user's first name, last name and password
-* All fields are required and the password must be at least 5 characters
+* All fields are required for successful signup
 * The continue button should be disabled if fields do not have input
 * Upon clicking the 'ZenFlow' in the top left corner, user should be redirected back to the landing page
 * Upon successful sign-up, I should be logged in and redirected to the dashboard or home page.
