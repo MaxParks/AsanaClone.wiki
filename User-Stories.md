@@ -7,14 +7,12 @@ Acceptance Criteria:
 * When logged out, I should see a "Get started" button next to the "Log in" button.
 * Upon clicking the Get started button, I should be directed to the first half of a form.
 * The page should include a form asking for the user's email.
-* The "Sign up" button should be disabled when the email field is empty
-* The email validation should check for the '@' symbol and a domain
-* There should be a red error message under the input if email does not pass validation
-* Clicking 'Sign Up' should direct user to the second half of the form
-* The page should ask for the user's first name, last name and password
-* All fields are required for successful signup
-* The continue button should be disabled if fields do not have input
-* Upon clicking the 'ZenFlow' in the top left corner, user should be redirected back to the landing page
+* The email validation should check for the '@' symbol and a domain.
+* There should be a red error message under the input if email does not pass validation or if there is no email provided.
+* Clicking 'Sign Up' should direct user to the second half of the form.
+* The page should ask for the user's first name, last name and password.
+* All fields are required for successful signup.
+* There should be red error messages for each input if they do not pass validation.
 * Upon successful sign-up, I should be logged in and redirected to the dashboard or home page.
 
 ## Log in:
@@ -23,11 +21,9 @@ As a registered user, I want to be able to log in to my account securely to acce
 Acceptance Criteria:
 
 * Upon clicking the "Log in" button, a modal pop-up should open that prompts for the Email Address and Password input boxes.
-* In the log-in modal, an extra link or button is available with the label "Demo User". Upon clicking this "Demo User" button, the user will be logged into the "demo" account.
-* Email must contain '@' and a domain and password must be at least 5 characters
-* Continue button should be disabled if fields are empty
+* In the log-in modal, there is a button with the label "Demo User". Upon clicking this "Demo User" button, the user will be logged into the "demo" account.
 * I should be able to enter my email and password to log in.
-* If email does not exist in the database or the password is wrong, there should be an error message in red text that says 'Email and/or password credentials are invalid
+* If email does not exist in the database or the password is wrong, there should be an error message in red text that says 'Email and/or password credentials are invalid'.
 * If email or password does not pass validations, error messages should show below input after user tries to submit
 * After successful login, I should be redirected to the dashboard or home page.
 
@@ -46,7 +42,6 @@ Acceptance Criteria:
 * The navigation bar should say 'Home'
 * The home page should greet the user and display the current date 
 * I should see an overview of the tasks that I have due today
-* Any completed tasks' checkmark should be green
 * I should be able to add a task from this section
 * I should see an overview of my current projects
 * I should be able to add a project from this section
@@ -56,16 +51,8 @@ Acceptance Criteria:
 As a user, I want to create a new project so that I can organize my tasks and collaborate with team members.
 
 Acceptance Criteria: 
-* There should be ‘Create Project’ buttons in the current user’s home page and the team overview
-* Upon clicking the ‘Create Project’ button, the user should be navigated to the first half of a form
-* The first part of the form should have a title ‘Create a new project’ and two inputs: ‘Project Name’ and ‘Select a Team’
-* Project name has validation: ‘Project name is required’
-* There should be a button ‘Continue’ that is disabled if validations are not met
-* This button should take you to another window that is the second part of the form
-* The second part of the form should have a title ‘Add the details’, a text area input ‘Project Description’, and a date input ‘Due Date’
-* The Project Description and Due Date inputs are not required
-* The due date input should have validations: ‘Must be in MM/DD/YYYY format’ and ‘Date cannot be in the past’
-* There should be a button at the bottom of the form that says ‘Go to project’
+* There should be ‘Create Project’ buttons in the current user’s home page in the Projects section
+* Clicking the create project button should open a form that asks for the project name, provides a drop down menu of all the teams the current user is a part of to select from, a description field and a due date field that opens a calendar from which the user can select a due date for the project.
 * All validation messages should show under each field in red text
 * After creation, should redirect to the project overview 
 * The project should now be visible in the project list
